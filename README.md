@@ -81,13 +81,16 @@ every return:
 forecast and a variance forecast with Student-t errors:
 
 ```math
-h_t = \sum_{k=1}^{3} \alpha_{t,k}\, \tanh\!\big(W_{hh}^{(k)} h_{t-1} + W_{xh}^{(k)} x_t + b^{(k)}\big), \qquad
+h_t = \sum_{k=1}^{3} \alpha_{t,k}\, \tanh\!\big(W_{hh}^{(k)} h_{t-1} + W_{xh}^{(k)} x_t + b^{(k)}\big)
+```
+
+```math
 \pi_{t+1} = \mathrm{softmax}\big(\ln \xi_{t+1|t} + W_r h_t + b_r\big)
 ```
 
 ```math
 \hat\sigma_{t+1}^2 = \Big(\sum_k \pi_{t+1,k}\,\sigma_k^2\Big)\exp(a^\top h_t + c), \qquad
-r_{t+1} = m + \hat\sigma_{t+1}\,\varepsilon_{t+1},\;\; \varepsilon \sim t_\nu
+r_{t+1} = m + \hat\sigma_{t+1}\,\varepsilon_{t+1}, \quad \varepsilon \sim t_\nu
 ```
 
 Trained on the Student-t likelihood plus 0.1 × the regime cross-entropy, by truncated back-propagation through
@@ -96,8 +99,8 @@ Details: [docs/findings.md § Model](docs/findings.md#3-the-regime-aware-rnn).
 
 ## 4. Results
 
-**Synthetic data.** The paper's three generators: S1 an AR process with deterministic regime switches, S2 an AR
-process with Markov switches, S3 a sinusoid with Markov switches.
+**Synthetic data.** The paper's three generators: S1 a random walk alternating with an AR(1) every 500 steps
+(deterministic switches), S2 two AR(3) processes with Markov switching, S3 a noisy sine wave switching between periods 50 and 200 (Markov).
 
 ![Synthetic sets](docs/images/fig_synthetic_sets.png)
 
