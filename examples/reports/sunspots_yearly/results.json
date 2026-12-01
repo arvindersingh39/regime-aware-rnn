@@ -1,0 +1,270 @@
+{
+  "data": {
+    "name": "Sunspots",
+    "frequency": "Yearly",
+    "start": "1700-01-01 00:00:00",
+    "end": "2008-01-01 00:00:00",
+    "n": 309,
+    "kind": "level",
+    "transform": "first difference",
+    "notes": []
+  },
+  "summary": {
+    "n": 308,
+    "mean": -0.006818181818181684,
+    "sd": 24.014423982768427,
+    "min": -58.4,
+    "median": -4.0,
+    "max": 103.69999999999999,
+    "skewness": 0.8798174352708995,
+    "excess_kurtosis": 1.3463989180605838,
+    "jb_stat": 63.0001798603275,
+    "jb_p": 2.087780148792637e-14
+  },
+  "ljung_box": {
+    "lag": 10,
+    "values": {
+      "test": "Ljung\u2013Box Q(10) on values",
+      "null": "No autocorrelation up to lag 10",
+      "statistic": 516.8859235240594,
+      "p_value": 1.0855330814875476e-104,
+      "reject": true,
+      "conclusion": "autocorrelated",
+      "p_bound": ""
+    },
+    "squares": {
+      "test": "Ljung\u2013Box Q(10) on squared values",
+      "null": "No autocorrelation up to lag 10",
+      "statistic": 92.49217659512541,
+      "p_value": 1.714078305356799e-15,
+      "reject": true,
+      "conclusion": "autocorrelated",
+      "p_bound": ""
+    }
+  },
+  "stationarity": {
+    "Sunspots (level)": [
+      {
+        "test": "Augmented Dickey\u2013Fuller (8 lags)",
+        "null": "Unit root (non-stationary)",
+        "statistic": -2.8377807249381988,
+        "p_value": 0.05307642172812007,
+        "reject": false,
+        "conclusion": "unit root not rejected",
+        "p_bound": ""
+      },
+      {
+        "test": "Phillips\u2013Perron Z(t) (lag 16)",
+        "null": "Unit root (non-stationary)",
+        "statistic": -4.756028004888934,
+        "p_value": 6.595892593571475e-05,
+        "reject": true,
+        "conclusion": "stationary",
+        "p_bound": ""
+      },
+      {
+        "test": "KPSS, level (lag 7)",
+        "null": "Stationary",
+        "statistic": 0.6698662984667937,
+        "p_value": 0.015052426476739324,
+        "reject": true,
+        "conclusion": "non-stationary",
+        "p_bound": ""
+      }
+    ],
+    "Change": [
+      {
+        "test": "Augmented Dickey\u2013Fuller (7 lags)",
+        "null": "Unit root (non-stationary)",
+        "statistic": -14.861663428129392,
+        "p_value": 1.715552423167096e-27,
+        "reject": true,
+        "conclusion": "stationary",
+        "p_bound": ""
+      },
+      {
+        "test": "Phillips\u2013Perron Z(t) (lag 16)",
+        "null": "Unit root (non-stationary)",
+        "statistic": -8.011257954741794,
+        "p_value": 2.19826474420626e-12,
+        "reject": true,
+        "conclusion": "stationary",
+        "p_bound": ""
+      },
+      {
+        "test": "KPSS, level (lag 0)",
+        "null": "Stationary",
+        "statistic": 0.021193425111194326,
+        "p_value": 0.1,
+        "reject": false,
+        "conclusion": "stationary",
+        "p_bound": ">"
+      }
+    ]
+  },
+  "arch_lm": {
+    "test": "ARCH-LM (12 lags)",
+    "null": "Constant conditional variance",
+    "statistic": 62.334839788074774,
+    "p_value": 8.443361603916498e-09,
+    "reject": true,
+    "conclusion": "variance clusters (ARCH effects)",
+    "p_bound": ""
+  },
+  "garch": {
+    "params": {
+      "mu": -0.32332633705602243,
+      "omega": 37.944007412753294,
+      "alpha[1]": 0.1978436873720926,
+      "beta[1]": 0.7525946285305382,
+      "nu": 9.981524855578098
+    },
+    "persistence": 0.9504383159026307,
+    "half_life": 13.636035713673575,
+    "bic": 2816.826001688204
+  },
+  "arma": {
+    "order": [
+      2,
+      2
+    ],
+    "bic": 2600.6516458452256,
+    "candidates": [
+      {
+        "ARMA order": "(2,2)",
+        "log-likelihood": -1283.1355235736921,
+        "AIC": 2578.2710471473843,
+        "BIC": 2600.6516458452256,
+        "\u0394BIC": 0.0
+      },
+      {
+        "ARMA order": "(2,1)",
+        "log-likelihood": -1300.9996633947387,
+        "AIC": 2611.9993267894774,
+        "BIC": 2630.6498257043454,
+        "\u0394BIC": 29.998179859119773
+      },
+      {
+        "ARMA order": "(0,2)",
+        "log-likelihood": -1351.580888604064,
+        "AIC": 2711.161777208128,
+        "BIC": 2726.082176340022,
+        "\u0394BIC": 125.43053049479659
+      },
+      {
+        "ARMA order": "(1,2)",
+        "log-likelihood": -1348.930731967584,
+        "AIC": 2707.861463935168,
+        "BIC": 2726.511962850036,
+        "\u0394BIC": 125.86031700481044
+      },
+      {
+        "ARMA order": "(2,0)",
+        "log-likelihood": -1353.4780145400518,
+        "AIC": 2714.9560290801037,
+        "BIC": 2729.876428211998,
+        "\u0394BIC": 129.22478236677216
+      },
+      {
+        "ARMA order": "(1,1)",
+        "log-likelihood": -1358.2558562312763,
+        "AIC": 2724.5117124625526,
+        "BIC": 2739.4321115944467,
+        "\u0394BIC": 138.7804657492211
+      },
+      {
+        "ARMA order": "(1,0)",
+        "log-likelihood": -1362.3448904910765,
+        "AIC": 2730.689780982153,
+        "BIC": 2741.8800803310737,
+        "\u0394BIC": 141.22843448584808
+      },
+      {
+        "ARMA order": "(0,1)",
+        "log-likelihood": -1368.6391395240103,
+        "AIC": 2743.2782790480205,
+        "BIC": 2754.468578396941,
+        "\u0394BIC": 153.81693255171558
+      },
+      {
+        "ARMA order": "(0,0)",
+        "log-likelihood": -1415.557890810927,
+        "AIC": 2835.115781621854,
+        "BIC": 2842.575981187801,
+        "\u0394BIC": 241.92433534257543
+      }
+    ],
+    "resid_ljung_box": {
+      "test": "Ljung\u2013Box Q(10) on residuals",
+      "null": "No autocorrelation up to lag 10",
+      "statistic": 26.379639658085324,
+      "p_value": 0.0032617844057250605,
+      "reject": true,
+      "conclusion": "autocorrelated",
+      "p_bound": ""
+    }
+  },
+  "regimes": {
+    "k": 2,
+    "sigma": [
+      14.315234495163851,
+      30.153732819769697
+    ],
+    "P": [
+      [
+        0.9452091805361886,
+        0.05479081946381137
+      ],
+      [
+        0.05257693671814012,
+        0.9474230632818599
+      ]
+    ],
+    "durations": [
+      18.25123277560189,
+      19.019746345453775
+    ],
+    "stationary": [
+      0.4896901880769517,
+      0.5103098119230483
+    ],
+    "loglik": -418.5779443963525
+  },
+  "verdict": [
+    {
+      "Question": "Fat tails?",
+      "Answer": "Yes",
+      "Evidence": "excess kurtosis 1.35"
+    },
+    {
+      "Question": "Mean predictable from the past?",
+      "Answer": "Yes",
+      "Evidence": "Ljung\u2013Box Q(10) p < 0.0001"
+    },
+    {
+      "Question": "Stationary?",
+      "Answer": "Stationary",
+      "Evidence": "on the change"
+    },
+    {
+      "Question": "Volatility clusters?",
+      "Answer": "Yes",
+      "Evidence": "ARCH-LM p < 0.0001"
+    },
+    {
+      "Question": "Mean model (BIC)",
+      "Answer": "ARMA(2, 2)",
+      "Evidence": "residual Ljung\u2013Box p 0.003"
+    },
+    {
+      "Question": "Distinct variance regimes?",
+      "Answer": "2 fitted",
+      "Evidence": "sd ratio 2.1"
+    },
+    {
+      "Question": "GARCH absorbs clustering?",
+      "Answer": "No",
+      "Evidence": "Q(10) on z\u00b2 p < 0.0001"
+    }
+  ]
+}
