@@ -1,0 +1,367 @@
+split,model,date,into,from,length_days,lag_days
+val,KNS forecast,2015-02-05,calm,turbulent,133,8.0
+val,KNS forecast,2015-08-17,turbulent,calm,2,
+val,KNS forecast,2015-08-19,crisis,turbulent,11,3.0
+val,KNS forecast,2015-09-03,turbulent,crisis,124,5.0
+val,KNS forecast,2016-03-03,calm,turbulent,76,11.0
+val,KNS forecast,2016-06-21,turbulent,calm,10,3.0
+val,KNS forecast,2016-07-06,calm,turbulent,44,7.0
+val,KNS forecast,2016-09-07,turbulent,calm,6,2.0
+val,KNS forecast,2016-09-15,calm,turbulent,343,9.0
+val,KNS forecast,2018-01-26,turbulent,calm,4,
+val,KNS forecast,2018-02-01,crisis,turbulent,6,2.0
+val,KNS forecast,2018-02-09,turbulent,crisis,44,4.0
+val,KNS forecast,2018-04-16,calm,turbulent,122,11.0
+val,KNS forecast,2018-10-08,turbulent,calm,49,2.0
+val,KNS forecast,2018-12-18,crisis,turbulent,11,5.0
+val,KNS forecast,2019-01-04,turbulent,crisis,12,3.0
+val,KNS forecast,2019-01-23,calm,turbulent,70,10.0
+val,KNS forecast,2019-05-03,turbulent,calm,23,6.0
+val,KNS forecast,2019-06-06,calm,turbulent,37,6.0
+val,KNS forecast,2019-07-30,turbulent,calm,25,4.0
+val,KNS forecast,2019-09-04,calm,turbulent,18,6.0
+val,KNS forecast,2019-09-30,turbulent,calm,8,2.0
+val,KNS forecast,2019-10-10,calm,turbulent,72,6.0
+val,KNS forecast,2020-01-24,turbulent,calm,19,5.0
+val,KNS forecast,2020-02-21,crisis,turbulent,47,2.0
+val,KNS forecast,2020-04-29,turbulent,crisis,28,5.0
+val,KNS forecast,2020-06-09,crisis,turbulent,3,2.0
+val,KNS forecast,2020-06-12,turbulent,crisis,23,4.0
+val,KNS forecast,2020-07-16,calm,turbulent,31,13.0
+val,KNS forecast,2020-08-28,turbulent,calm,61,4.0
+val,KNS forecast,2020-11-24,calm,turbulent,36,6.0
+val,KNS forecast,2021-01-19,turbulent,calm,13,6.0
+val,KNS forecast,2021-02-05,calm,turbulent,9,4.0
+val,KNS forecast,2021-02-19,turbulent,calm,21,4.0
+val,KNS forecast,2021-03-22,calm,turbulent,32,12.0
+val,KNS forecast,2021-05-06,turbulent,calm,8,4.0
+val,KNS forecast,2021-05-18,calm,turbulent,84,7.0
+val,KNS forecast,2021-09-16,turbulent,calm,15,5.0
+val,KNS forecast,2021-10-07,calm,turbulent,33,10.0
+val,KNS forecast,2021-11-23,turbulent,calm,102,2.0
+val,KNS forecast,2022-04-21,crisis,turbulent,44,6.0
+val,KNS forecast,2022-06-24,turbulent,crisis,65,4.0
+val,KNS forecast,2022-09-27,crisis,turbulent,32,5.0
+val,KNS forecast,2022-11-10,turbulent,crisis,96,4.0
+val,KNS forecast,2023-03-31,calm,turbulent,15,5.0
+val,KNS forecast,2023-04-24,turbulent,calm,9,3.0
+val,KNS forecast,2023-05-05,calm,turbulent,102,5.0
+val,KNS forecast,2023-10-02,turbulent,calm,31,14.0
+val,KNS forecast,2023-11-14,calm,turbulent,32,6.0
+val,Persistence (today's regime),2015-02-05,calm,turbulent,133,8.0
+val,Persistence (today's regime),2015-08-17,turbulent,calm,2,
+val,Persistence (today's regime),2015-08-19,crisis,turbulent,11,3.0
+val,Persistence (today's regime),2015-09-03,turbulent,crisis,124,5.0
+val,Persistence (today's regime),2016-03-03,calm,turbulent,76,11.0
+val,Persistence (today's regime),2016-06-21,turbulent,calm,10,3.0
+val,Persistence (today's regime),2016-07-06,calm,turbulent,44,7.0
+val,Persistence (today's regime),2016-09-07,turbulent,calm,6,2.0
+val,Persistence (today's regime),2016-09-15,calm,turbulent,343,9.0
+val,Persistence (today's regime),2018-01-26,turbulent,calm,4,
+val,Persistence (today's regime),2018-02-01,crisis,turbulent,6,2.0
+val,Persistence (today's regime),2018-02-09,turbulent,crisis,44,4.0
+val,Persistence (today's regime),2018-04-16,calm,turbulent,122,11.0
+val,Persistence (today's regime),2018-10-08,turbulent,calm,49,2.0
+val,Persistence (today's regime),2018-12-18,crisis,turbulent,11,5.0
+val,Persistence (today's regime),2019-01-04,turbulent,crisis,12,3.0
+val,Persistence (today's regime),2019-01-23,calm,turbulent,70,10.0
+val,Persistence (today's regime),2019-05-03,turbulent,calm,23,6.0
+val,Persistence (today's regime),2019-06-06,calm,turbulent,37,6.0
+val,Persistence (today's regime),2019-07-30,turbulent,calm,25,4.0
+val,Persistence (today's regime),2019-09-04,calm,turbulent,18,6.0
+val,Persistence (today's regime),2019-09-30,turbulent,calm,8,2.0
+val,Persistence (today's regime),2019-10-10,calm,turbulent,72,6.0
+val,Persistence (today's regime),2020-01-24,turbulent,calm,19,5.0
+val,Persistence (today's regime),2020-02-21,crisis,turbulent,47,2.0
+val,Persistence (today's regime),2020-04-29,turbulent,crisis,28,5.0
+val,Persistence (today's regime),2020-06-09,crisis,turbulent,3,2.0
+val,Persistence (today's regime),2020-06-12,turbulent,crisis,23,4.0
+val,Persistence (today's regime),2020-07-16,calm,turbulent,31,13.0
+val,Persistence (today's regime),2020-08-28,turbulent,calm,61,4.0
+val,Persistence (today's regime),2020-11-24,calm,turbulent,36,8.0
+val,Persistence (today's regime),2021-01-19,turbulent,calm,13,6.0
+val,Persistence (today's regime),2021-02-05,calm,turbulent,9,4.0
+val,Persistence (today's regime),2021-02-19,turbulent,calm,21,4.0
+val,Persistence (today's regime),2021-03-22,calm,turbulent,32,12.0
+val,Persistence (today's regime),2021-05-06,turbulent,calm,8,4.0
+val,Persistence (today's regime),2021-05-18,calm,turbulent,84,7.0
+val,Persistence (today's regime),2021-09-16,turbulent,calm,15,5.0
+val,Persistence (today's regime),2021-10-07,calm,turbulent,33,10.0
+val,Persistence (today's regime),2021-11-23,turbulent,calm,102,2.0
+val,Persistence (today's regime),2022-04-21,crisis,turbulent,44,6.0
+val,Persistence (today's regime),2022-06-24,turbulent,crisis,65,4.0
+val,Persistence (today's regime),2022-09-27,crisis,turbulent,32,5.0
+val,Persistence (today's regime),2022-11-10,turbulent,crisis,96,4.0
+val,Persistence (today's regime),2023-03-31,calm,turbulent,15,5.0
+val,Persistence (today's regime),2023-04-24,turbulent,calm,9,3.0
+val,Persistence (today's regime),2023-05-05,calm,turbulent,102,5.0
+val,Persistence (today's regime),2023-10-02,turbulent,calm,31,14.0
+val,Persistence (today's regime),2023-11-14,calm,turbulent,32,6.0
+val,Logistic regression,2015-02-05,calm,turbulent,133,7.0
+val,Logistic regression,2015-08-17,turbulent,calm,2,
+val,Logistic regression,2015-08-19,crisis,turbulent,11,3.0
+val,Logistic regression,2015-09-03,turbulent,crisis,124,4.0
+val,Logistic regression,2016-03-03,calm,turbulent,76,10.0
+val,Logistic regression,2016-06-21,turbulent,calm,10,3.0
+val,Logistic regression,2016-07-06,calm,turbulent,44,7.0
+val,Logistic regression,2016-09-07,turbulent,calm,6,2.0
+val,Logistic regression,2016-09-15,calm,turbulent,343,9.0
+val,Logistic regression,2018-01-26,turbulent,calm,4,
+val,Logistic regression,2018-02-01,crisis,turbulent,6,2.0
+val,Logistic regression,2018-02-09,turbulent,crisis,44,3.0
+val,Logistic regression,2018-04-16,calm,turbulent,122,11.0
+val,Logistic regression,2018-10-08,turbulent,calm,49,2.0
+val,Logistic regression,2018-12-18,crisis,turbulent,11,5.0
+val,Logistic regression,2019-01-04,turbulent,crisis,12,3.0
+val,Logistic regression,2019-01-23,calm,turbulent,70,10.0
+val,Logistic regression,2019-05-03,turbulent,calm,23,6.0
+val,Logistic regression,2019-06-06,calm,turbulent,37,5.0
+val,Logistic regression,2019-07-30,turbulent,calm,25,4.0
+val,Logistic regression,2019-09-04,calm,turbulent,18,6.0
+val,Logistic regression,2019-09-30,turbulent,calm,8,2.0
+val,Logistic regression,2019-10-10,calm,turbulent,72,6.0
+val,Logistic regression,2020-01-24,turbulent,calm,19,5.0
+val,Logistic regression,2020-02-21,crisis,turbulent,47,2.0
+val,Logistic regression,2020-04-29,turbulent,crisis,28,4.0
+val,Logistic regression,2020-06-09,crisis,turbulent,3,2.0
+val,Logistic regression,2020-06-12,turbulent,crisis,23,4.0
+val,Logistic regression,2020-07-16,calm,turbulent,31,13.0
+val,Logistic regression,2020-08-28,turbulent,calm,61,4.0
+val,Logistic regression,2020-11-24,calm,turbulent,36,6.0
+val,Logistic regression,2021-01-19,turbulent,calm,13,6.0
+val,Logistic regression,2021-02-05,calm,turbulent,9,4.0
+val,Logistic regression,2021-02-19,turbulent,calm,21,4.0
+val,Logistic regression,2021-03-22,calm,turbulent,32,3.0
+val,Logistic regression,2021-05-06,turbulent,calm,8,4.0
+val,Logistic regression,2021-05-18,calm,turbulent,84,7.0
+val,Logistic regression,2021-09-16,turbulent,calm,15,2.0
+val,Logistic regression,2021-10-07,calm,turbulent,33,4.0
+val,Logistic regression,2021-11-23,turbulent,calm,102,2.0
+val,Logistic regression,2022-04-21,crisis,turbulent,44,6.0
+val,Logistic regression,2022-06-24,turbulent,crisis,65,4.0
+val,Logistic regression,2022-09-27,crisis,turbulent,32,5.0
+val,Logistic regression,2022-11-10,turbulent,crisis,96,4.0
+val,Logistic regression,2023-03-31,calm,turbulent,15,5.0
+val,Logistic regression,2023-04-24,turbulent,calm,9,3.0
+val,Logistic regression,2023-05-05,calm,turbulent,102,5.0
+val,Logistic regression,2023-10-02,turbulent,calm,31,1.0
+val,Logistic regression,2023-11-14,calm,turbulent,32,6.0
+val,Counted chain,2015-02-05,calm,turbulent,133,8.0
+val,Counted chain,2015-08-17,turbulent,calm,2,
+val,Counted chain,2015-08-19,crisis,turbulent,11,3.0
+val,Counted chain,2015-09-03,turbulent,crisis,124,5.0
+val,Counted chain,2016-03-03,calm,turbulent,76,11.0
+val,Counted chain,2016-06-21,turbulent,calm,10,3.0
+val,Counted chain,2016-07-06,calm,turbulent,44,7.0
+val,Counted chain,2016-09-07,turbulent,calm,6,2.0
+val,Counted chain,2016-09-15,calm,turbulent,343,9.0
+val,Counted chain,2018-01-26,turbulent,calm,4,
+val,Counted chain,2018-02-01,crisis,turbulent,6,2.0
+val,Counted chain,2018-02-09,turbulent,crisis,44,4.0
+val,Counted chain,2018-04-16,calm,turbulent,122,11.0
+val,Counted chain,2018-10-08,turbulent,calm,49,2.0
+val,Counted chain,2018-12-18,crisis,turbulent,11,5.0
+val,Counted chain,2019-01-04,turbulent,crisis,12,3.0
+val,Counted chain,2019-01-23,calm,turbulent,70,10.0
+val,Counted chain,2019-05-03,turbulent,calm,23,6.0
+val,Counted chain,2019-06-06,calm,turbulent,37,6.0
+val,Counted chain,2019-07-30,turbulent,calm,25,4.0
+val,Counted chain,2019-09-04,calm,turbulent,18,6.0
+val,Counted chain,2019-09-30,turbulent,calm,8,2.0
+val,Counted chain,2019-10-10,calm,turbulent,72,6.0
+val,Counted chain,2020-01-24,turbulent,calm,19,5.0
+val,Counted chain,2020-02-21,crisis,turbulent,47,2.0
+val,Counted chain,2020-04-29,turbulent,crisis,28,5.0
+val,Counted chain,2020-06-09,crisis,turbulent,3,2.0
+val,Counted chain,2020-06-12,turbulent,crisis,23,4.0
+val,Counted chain,2020-07-16,calm,turbulent,31,13.0
+val,Counted chain,2020-08-28,turbulent,calm,61,4.0
+val,Counted chain,2020-11-24,calm,turbulent,36,8.0
+val,Counted chain,2021-01-19,turbulent,calm,13,6.0
+val,Counted chain,2021-02-05,calm,turbulent,9,4.0
+val,Counted chain,2021-02-19,turbulent,calm,21,4.0
+val,Counted chain,2021-03-22,calm,turbulent,32,12.0
+val,Counted chain,2021-05-06,turbulent,calm,8,4.0
+val,Counted chain,2021-05-18,calm,turbulent,84,7.0
+val,Counted chain,2021-09-16,turbulent,calm,15,5.0
+val,Counted chain,2021-10-07,calm,turbulent,33,10.0
+val,Counted chain,2021-11-23,turbulent,calm,102,2.0
+val,Counted chain,2022-04-21,crisis,turbulent,44,6.0
+val,Counted chain,2022-06-24,turbulent,crisis,65,4.0
+val,Counted chain,2022-09-27,crisis,turbulent,32,5.0
+val,Counted chain,2022-11-10,turbulent,crisis,96,4.0
+val,Counted chain,2023-03-31,calm,turbulent,15,5.0
+val,Counted chain,2023-04-24,turbulent,calm,9,3.0
+val,Counted chain,2023-05-05,calm,turbulent,102,5.0
+val,Counted chain,2023-10-02,turbulent,calm,31,14.0
+val,Counted chain,2023-11-14,calm,turbulent,32,6.0
+val,Regime-aware RNN (joint),2015-02-05,calm,turbulent,133,7.0
+val,Regime-aware RNN (joint),2015-08-17,turbulent,calm,2,
+val,Regime-aware RNN (joint),2015-08-19,crisis,turbulent,11,3.0
+val,Regime-aware RNN (joint),2015-09-03,turbulent,crisis,124,5.0
+val,Regime-aware RNN (joint),2016-03-03,calm,turbulent,76,10.0
+val,Regime-aware RNN (joint),2016-06-21,turbulent,calm,10,3.0
+val,Regime-aware RNN (joint),2016-07-06,calm,turbulent,44,7.0
+val,Regime-aware RNN (joint),2016-09-07,turbulent,calm,6,2.0
+val,Regime-aware RNN (joint),2016-09-15,calm,turbulent,343,9.0
+val,Regime-aware RNN (joint),2018-01-26,turbulent,calm,4,
+val,Regime-aware RNN (joint),2018-02-01,crisis,turbulent,6,2.0
+val,Regime-aware RNN (joint),2018-02-09,turbulent,crisis,44,4.0
+val,Regime-aware RNN (joint),2018-04-16,calm,turbulent,122,9.0
+val,Regime-aware RNN (joint),2018-10-08,turbulent,calm,49,2.0
+val,Regime-aware RNN (joint),2018-12-18,crisis,turbulent,11,5.0
+val,Regime-aware RNN (joint),2019-01-04,turbulent,crisis,12,3.0
+val,Regime-aware RNN (joint),2019-01-23,calm,turbulent,70,9.0
+val,Regime-aware RNN (joint),2019-05-03,turbulent,calm,23,6.0
+val,Regime-aware RNN (joint),2019-06-06,calm,turbulent,37,5.0
+val,Regime-aware RNN (joint),2019-07-30,turbulent,calm,25,4.0
+val,Regime-aware RNN (joint),2019-09-04,calm,turbulent,18,5.0
+val,Regime-aware RNN (joint),2019-09-30,turbulent,calm,8,2.0
+val,Regime-aware RNN (joint),2019-10-10,calm,turbulent,72,7.0
+val,Regime-aware RNN (joint),2020-01-24,turbulent,calm,19,5.0
+val,Regime-aware RNN (joint),2020-02-21,crisis,turbulent,47,2.0
+val,Regime-aware RNN (joint),2020-04-29,turbulent,crisis,28,5.0
+val,Regime-aware RNN (joint),2020-06-09,crisis,turbulent,3,2.0
+val,Regime-aware RNN (joint),2020-06-12,turbulent,crisis,23,4.0
+val,Regime-aware RNN (joint),2020-07-16,calm,turbulent,31,4.0
+val,Regime-aware RNN (joint),2020-08-28,turbulent,calm,61,4.0
+val,Regime-aware RNN (joint),2020-11-24,calm,turbulent,36,6.0
+val,Regime-aware RNN (joint),2021-01-19,turbulent,calm,13,6.0
+val,Regime-aware RNN (joint),2021-02-05,calm,turbulent,9,4.0
+val,Regime-aware RNN (joint),2021-02-19,turbulent,calm,21,4.0
+val,Regime-aware RNN (joint),2021-03-22,calm,turbulent,32,3.0
+val,Regime-aware RNN (joint),2021-05-06,turbulent,calm,8,4.0
+val,Regime-aware RNN (joint),2021-05-18,calm,turbulent,84,6.0
+val,Regime-aware RNN (joint),2021-09-16,turbulent,calm,15,2.0
+val,Regime-aware RNN (joint),2021-10-07,calm,turbulent,33,9.0
+val,Regime-aware RNN (joint),2021-11-23,turbulent,calm,102,2.0
+val,Regime-aware RNN (joint),2022-04-21,crisis,turbulent,44,6.0
+val,Regime-aware RNN (joint),2022-06-24,turbulent,crisis,65,5.0
+val,Regime-aware RNN (joint),2022-09-27,crisis,turbulent,32,8.0
+val,Regime-aware RNN (joint),2022-11-10,turbulent,crisis,96,4.0
+val,Regime-aware RNN (joint),2023-03-31,calm,turbulent,15,5.0
+val,Regime-aware RNN (joint),2023-04-24,turbulent,calm,9,3.0
+val,Regime-aware RNN (joint),2023-05-05,calm,turbulent,102,6.0
+val,Regime-aware RNN (joint),2023-10-02,turbulent,calm,31,1.0
+val,Regime-aware RNN (joint),2023-11-14,calm,turbulent,32,6.0
+val,Regime-aware RNN (head-only),2015-02-05,calm,turbulent,133,7.0
+val,Regime-aware RNN (head-only),2015-08-17,turbulent,calm,2,
+val,Regime-aware RNN (head-only),2015-08-19,crisis,turbulent,11,3.0
+val,Regime-aware RNN (head-only),2015-09-03,turbulent,crisis,124,6.0
+val,Regime-aware RNN (head-only),2016-03-03,calm,turbulent,76,9.0
+val,Regime-aware RNN (head-only),2016-06-21,turbulent,calm,10,3.0
+val,Regime-aware RNN (head-only),2016-07-06,calm,turbulent,44,6.0
+val,Regime-aware RNN (head-only),2016-09-07,turbulent,calm,6,2.0
+val,Regime-aware RNN (head-only),2016-09-15,calm,turbulent,343,9.0
+val,Regime-aware RNN (head-only),2018-01-26,turbulent,calm,4,
+val,Regime-aware RNN (head-only),2018-02-01,crisis,turbulent,6,2.0
+val,Regime-aware RNN (head-only),2018-02-09,turbulent,crisis,44,4.0
+val,Regime-aware RNN (head-only),2018-04-16,calm,turbulent,122,15.0
+val,Regime-aware RNN (head-only),2018-10-08,turbulent,calm,49,2.0
+val,Regime-aware RNN (head-only),2018-12-18,crisis,turbulent,11,5.0
+val,Regime-aware RNN (head-only),2019-01-04,turbulent,crisis,12,3.0
+val,Regime-aware RNN (head-only),2019-01-23,calm,turbulent,70,9.0
+val,Regime-aware RNN (head-only),2019-05-03,turbulent,calm,23,6.0
+val,Regime-aware RNN (head-only),2019-06-06,calm,turbulent,37,5.0
+val,Regime-aware RNN (head-only),2019-07-30,turbulent,calm,25,4.0
+val,Regime-aware RNN (head-only),2019-09-04,calm,turbulent,18,5.0
+val,Regime-aware RNN (head-only),2019-09-30,turbulent,calm,8,2.0
+val,Regime-aware RNN (head-only),2019-10-10,calm,turbulent,72,6.0
+val,Regime-aware RNN (head-only),2020-01-24,turbulent,calm,19,5.0
+val,Regime-aware RNN (head-only),2020-02-21,crisis,turbulent,47,2.0
+val,Regime-aware RNN (head-only),2020-04-29,turbulent,crisis,28,6.0
+val,Regime-aware RNN (head-only),2020-06-09,crisis,turbulent,3,2.0
+val,Regime-aware RNN (head-only),2020-06-12,turbulent,crisis,23,4.0
+val,Regime-aware RNN (head-only),2020-07-16,calm,turbulent,31,4.0
+val,Regime-aware RNN (head-only),2020-08-28,turbulent,calm,61,4.0
+val,Regime-aware RNN (head-only),2020-11-24,calm,turbulent,36,6.0
+val,Regime-aware RNN (head-only),2021-01-19,turbulent,calm,13,6.0
+val,Regime-aware RNN (head-only),2021-02-05,calm,turbulent,9,4.0
+val,Regime-aware RNN (head-only),2021-02-19,turbulent,calm,21,4.0
+val,Regime-aware RNN (head-only),2021-03-22,calm,turbulent,32,7.0
+val,Regime-aware RNN (head-only),2021-05-06,turbulent,calm,8,4.0
+val,Regime-aware RNN (head-only),2021-05-18,calm,turbulent,84,6.0
+val,Regime-aware RNN (head-only),2021-09-16,turbulent,calm,15,2.0
+val,Regime-aware RNN (head-only),2021-10-07,calm,turbulent,33,9.0
+val,Regime-aware RNN (head-only),2021-11-23,turbulent,calm,102,2.0
+val,Regime-aware RNN (head-only),2022-04-21,crisis,turbulent,44,6.0
+val,Regime-aware RNN (head-only),2022-06-24,turbulent,crisis,65,5.0
+val,Regime-aware RNN (head-only),2022-09-27,crisis,turbulent,32,8.0
+val,Regime-aware RNN (head-only),2022-11-10,turbulent,crisis,96,3.0
+val,Regime-aware RNN (head-only),2023-03-31,calm,turbulent,15,5.0
+val,Regime-aware RNN (head-only),2023-04-24,turbulent,calm,9,3.0
+val,Regime-aware RNN (head-only),2023-05-05,calm,turbulent,102,5.0
+val,Regime-aware RNN (head-only),2023-10-02,turbulent,calm,31,1.0
+val,Regime-aware RNN (head-only),2023-11-14,calm,turbulent,32,5.0
+test,KNS forecast,2024-07-15,turbulent,calm,41,7.0
+test,KNS forecast,2024-09-11,calm,turbulent,35,5.0
+test,KNS forecast,2024-10-30,turbulent,calm,6,5.0
+test,KNS forecast,2024-11-07,calm,turbulent,26,9.0
+test,KNS forecast,2024-12-16,turbulent,calm,27,2.0
+test,KNS forecast,2025-01-28,calm,turbulent,14,6.0
+test,KNS forecast,2025-02-18,turbulent,calm,31,7.0
+test,KNS forecast,2025-04-02,crisis,turbulent,13,1.0
+test,KNS forecast,2025-04-22,turbulent,crisis,25,4.0
+test,KNS forecast,2025-05-28,calm,turbulent,92,5.0
+test,KNS forecast,2025-10-08,turbulent,calm,34,2.0
+test,KNS forecast,2025-11-25,calm,turbulent,24,6.0
+test,Persistence (today's regime),2024-07-15,turbulent,calm,41,7.0
+test,Persistence (today's regime),2024-09-11,calm,turbulent,35,5.0
+test,Persistence (today's regime),2024-10-30,turbulent,calm,6,5.0
+test,Persistence (today's regime),2024-11-07,calm,turbulent,26,9.0
+test,Persistence (today's regime),2024-12-16,turbulent,calm,27,2.0
+test,Persistence (today's regime),2025-01-28,calm,turbulent,14,6.0
+test,Persistence (today's regime),2025-02-18,turbulent,calm,31,7.0
+test,Persistence (today's regime),2025-04-02,crisis,turbulent,13,1.0
+test,Persistence (today's regime),2025-04-22,turbulent,crisis,25,4.0
+test,Persistence (today's regime),2025-05-28,calm,turbulent,92,5.0
+test,Persistence (today's regime),2025-10-08,turbulent,calm,34,2.0
+test,Persistence (today's regime),2025-11-25,calm,turbulent,24,6.0
+test,Logistic regression,2024-07-15,turbulent,calm,41,7.0
+test,Logistic regression,2024-09-11,calm,turbulent,35,5.0
+test,Logistic regression,2024-10-30,turbulent,calm,6,1.0
+test,Logistic regression,2024-11-07,calm,turbulent,26,8.0
+test,Logistic regression,2024-12-16,turbulent,calm,27,2.0
+test,Logistic regression,2025-01-28,calm,turbulent,14,6.0
+test,Logistic regression,2025-02-18,turbulent,calm,31,3.0
+test,Logistic regression,2025-04-02,crisis,turbulent,13,1.0
+test,Logistic regression,2025-04-22,turbulent,crisis,25,4.0
+test,Logistic regression,2025-05-28,calm,turbulent,92,5.0
+test,Logistic regression,2025-10-08,turbulent,calm,34,2.0
+test,Logistic regression,2025-11-25,calm,turbulent,24,6.0
+test,Counted chain,2024-07-15,turbulent,calm,41,7.0
+test,Counted chain,2024-09-11,calm,turbulent,35,5.0
+test,Counted chain,2024-10-30,turbulent,calm,6,5.0
+test,Counted chain,2024-11-07,calm,turbulent,26,9.0
+test,Counted chain,2024-12-16,turbulent,calm,27,2.0
+test,Counted chain,2025-01-28,calm,turbulent,14,6.0
+test,Counted chain,2025-02-18,turbulent,calm,31,7.0
+test,Counted chain,2025-04-02,crisis,turbulent,13,1.0
+test,Counted chain,2025-04-22,turbulent,crisis,25,4.0
+test,Counted chain,2025-05-28,calm,turbulent,92,5.0
+test,Counted chain,2025-10-08,turbulent,calm,34,2.0
+test,Counted chain,2025-11-25,calm,turbulent,24,6.0
+test,Regime-aware RNN (joint),2024-07-15,turbulent,calm,41,7.0
+test,Regime-aware RNN (joint),2024-09-11,calm,turbulent,35,8.0
+test,Regime-aware RNN (joint),2024-10-30,turbulent,calm,6,1.0
+test,Regime-aware RNN (joint),2024-11-07,calm,turbulent,26,8.0
+test,Regime-aware RNN (joint),2024-12-16,turbulent,calm,27,2.0
+test,Regime-aware RNN (joint),2025-01-28,calm,turbulent,14,6.0
+test,Regime-aware RNN (joint),2025-02-18,turbulent,calm,31,3.0
+test,Regime-aware RNN (joint),2025-04-02,crisis,turbulent,13,1.0
+test,Regime-aware RNN (joint),2025-04-22,turbulent,crisis,25,5.0
+test,Regime-aware RNN (joint),2025-05-28,calm,turbulent,92,5.0
+test,Regime-aware RNN (joint),2025-10-08,turbulent,calm,34,2.0
+test,Regime-aware RNN (joint),2025-11-25,calm,turbulent,24,6.0
+test,Regime-aware RNN (head-only),2024-07-15,turbulent,calm,41,7.0
+test,Regime-aware RNN (head-only),2024-09-11,calm,turbulent,35,5.0
+test,Regime-aware RNN (head-only),2024-10-30,turbulent,calm,6,5.0
+test,Regime-aware RNN (head-only),2024-11-07,calm,turbulent,26,9.0
+test,Regime-aware RNN (head-only),2024-12-16,turbulent,calm,27,2.0
+test,Regime-aware RNN (head-only),2025-01-28,calm,turbulent,14,7.0
+test,Regime-aware RNN (head-only),2025-02-18,turbulent,calm,31,3.0
+test,Regime-aware RNN (head-only),2025-04-02,crisis,turbulent,13,1.0
+test,Regime-aware RNN (head-only),2025-04-22,turbulent,crisis,25,5.0
+test,Regime-aware RNN (head-only),2025-05-28,calm,turbulent,92,4.0
+test,Regime-aware RNN (head-only),2025-10-08,turbulent,calm,34,2.0
+test,Regime-aware RNN (head-only),2025-11-25,calm,turbulent,24,5.0

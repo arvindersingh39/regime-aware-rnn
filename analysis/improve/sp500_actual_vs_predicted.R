@@ -1,0 +1,28 @@
+# S&P 500 test window (Feb-Jun 2025): actual daily returns vs the regime-aware RNN's predicted +-2 sd band,
+# with the KNS regime shaded and the model's forecast regime probabilities below.
+w <- read.csv("results/sp500/improve/sp500_window_2025.csv"); w$target <- as.Date(w$target)
+fill <- c("#F4F4F4", "#D3DDE8", "#94AAC4")
+png("docs/images/fig_sp500_actual_vs_predicted.png", width = 3200, height = 1250, res = 200, family = "Helvetica")
+layout(matrix(1:2, 2), heights = c(2.6, 1))
+par(mar = c(0.6, 4.4, 4.2, 1), mgp = c(2.5, 0.6, 0), las = 1, cex.axis = 1.05)
+yl <- c(0, 10); n <- nrow(w); step <- c(diff(as.numeric(w$target)), 1)
+plot(w$target, w$y, type = "n", ylim = yl, xaxs = "i", xaxt = "n", yaxt = "n", xlab = "", ylab = "Size of daily move (%)")
+axis(2, at = seq(-10, 10, 5), labels = gsub("-", "−", seq(-10, 10, 5)))
+run <- rle(w$k); e <- cumsum(run$lengths); b <- c(1, head(e, -1) + 1)
+for (i in seq_along(run$values)) rect(w$target[b[i]], -99, w$target[e[i]] + step[e[i]], 99, col = fill[run$values[i] + 1], border = NA)
+lines(w$target, abs(w$y - w$m), lwd = 1.5); lines(w$target, w$sd, col = "#B2182B", lwd = 2.2); box()
+title("Actual vs predicted daily volatility, regime-aware RNN", font.main = 2, cex.main = 1.2, line = 2.6)
+par(xpd = NA)
+legend("topleft", inset = c(0, -0.13), bty = "n", horiz = TRUE, cex = 0.95, lwd = c(1.6, 2.2),
+       col = c("black", "#B2182B"), legend = c("Actual |return|", "Predicted \u03c3"))
+legend("topright", inset = c(0, -0.13), bty = "n", horiz = TRUE, cex = 0.95, pch = 22, pt.bg = fill, col = "grey50",
+       pt.cex = 2.2, legend = c("Calm", "Turbulent", "Crisis"))
+par(xpd = FALSE)
+par(mar = c(3.2, 4.4, 0.6, 1))
+P <- t(as.matrix(w[, c("p0", "p1", "p2")]))
+plot(w$target, w$p2, type = "n", ylim = c(0, 1), xaxs = "i", xlab = "", ylab = "Forecast regime", yaxt = "n")
+axis(2, at = c(0, 0.5, 1))
+cum <- apply(P, 2, cumsum)
+for (j in 3:1) polygon(c(w$target, rev(w$target)), c(cum[j, ], rep(0, n)), col = fill[j], border = NA)
+lines(w$target, cum[1, ], col = "grey40", lwd = 0.6); lines(w$target, cum[2, ], col = "grey40", lwd = 0.6); box()
+dev.off()

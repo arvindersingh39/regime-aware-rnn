@@ -1,0 +1,91 @@
+training n = 8323 
+	ARCH LM-test; Null hypothesis: no ARCH effects
+data:  y
+Chi-squared = 746.13, df = 12, p-value < 2.2e-16
+PACF of centred squared returns, lags 1-30:
+ [1]  0.136  0.193  0.062  0.036  0.151  0.040  0.009  0.042  0.051  0.007
+[11]  0.047  0.028  0.003 -0.016  0.030  0.025  0.019  0.026  0.018  0.008
+[21]  0.024  0.002  0.024  0.005  0.000  0.002  0.045  0.018  0.025 -0.002
+last PACF lag outside the band within 1-30: 29 
+ARCH(1)                    logLik   -11586.6  AIC 2.7852  BIC 2.7886
+ARCH(2)                    logLik   -11414.8  AIC 2.7442  BIC 2.7484
+ARCH(3)                    logLik   -11309.7  AIC 2.7191  BIC 2.7242
+ARCH(4)                    logLik   -11213.3  AIC 2.6962  BIC 2.7021
+ARCH(5)                    logLik   -11146.3  AIC 2.6804  BIC 2.6871
+ARCH(6)                    logLik   -11105.6  AIC 2.6708  BIC 2.6784
+ARCH(7)                    logLik   -11082.9  AIC 2.6656  BIC 2.6740
+ARCH(8)                    logLik   -11055.9  AIC 2.6594  BIC 2.6686
+ARCH(9)                    logLik   -11043.0  AIC 2.6565  BIC 2.6666
+ARCH(10)                   logLik   -11024.8  AIC 2.6524  BIC 2.6633
+ARCH(11)                   logLik   -11012.8  AIC 2.6497  BIC 2.6615
+ARCH(12)                   logLik   -11012.1  AIC 2.6498  BIC 2.6625
+ARCH(13)                   logLik   -11005.9  AIC 2.6485  BIC 2.6621
+ARCH(14)                   logLik   -11000.8  AIC 2.6476  BIC 2.6619
+ARCH(15)                   logLik   -10999.7  AIC 2.6475  BIC 2.6627
+GARCH(1,1)                 logLik   -10989.9  AIC 2.6421  BIC 2.6463
+GARCH(1,2)                 logLik   -10989.9  AIC 2.6423  BIC 2.6474
+GARCH(1,3)                 logLik   -10989.9  AIC 2.6425  BIC 2.6484
+GARCH(2,1)                 logLik   -10984.2  AIC 2.6409  BIC 2.6460
+GARCH(2,2)                 logLik   -10983.8  AIC 2.6411  BIC 2.6470
+GARCH(2,3)                 logLik   -10983.8  AIC 2.6413  BIC 2.6481
+GARCH(3,1)                 logLik   -10984.2  AIC 2.6412  BIC 2.6471
+GARCH(3,2)                 logLik   -10983.8  AIC 2.6413  BIC 2.6481
+GARCH(3,3)                 logLik   -10983.7  AIC 2.6415  BIC 2.6491
+Warning message:
+In sqrt(diag(fit$cvar)) : NaNs produced
+ARMA(0,1)-GARCH(2,1)       logLik   -10981.5  AIC 2.6405  BIC 2.6464
+ARMA(0,2)-GARCH(2,1)       logLik   -10978.1  AIC 2.6399  BIC 2.6467
+ARMA(1,0)-GARCH(2,1)       logLik   -10981.5  AIC 2.6405  BIC 2.6464
+ARMA(1,1)-GARCH(2,1)       logLik   -10971.3  AIC 2.6383  BIC 2.6450
+ARMA(1,2)-GARCH(2,1)       logLik   -10966.4  AIC 2.6374  BIC 2.6450
+ARMA(2,0)-GARCH(2,1)       logLik   -10978.4  AIC 2.6400  BIC 2.6468
+ARMA(2,1)-GARCH(2,1)       logLik   -10966.4  AIC 2.6374  BIC 2.6450
+ARMA(2,2)-GARCH(2,1)       logLik   -10966.2  AIC 2.6375  BIC 2.6460
+Warning message:
+In arima(.series$x, order = c(u, 0, v), include.mean = include.mean) :
+  possible convergence problem: optim gave code = 1
+selected by BIC:
+                  ARCH                  GARCH             ARMA-GARCH 
+            "ARCH(11)"           "GARCH(2,1)" "ARMA(2,1)-GARCH(2,1)" 
+selected by AIC:
+                  ARCH                  GARCH             ARMA-GARCH 
+            "ARCH(15)"           "GARCH(2,1)" "ARMA(2,1)-GARCH(2,1)" 
+GARCH(2,1)  BIC normal 2.7076  vs  std 2.6460
+== ARCH(11) ==
+         Estimate  Std. Error  t value Pr(>|t|)
+mu         0.0666      0.0083   8.0524   0.0000
+omega      0.2152      0.0175  12.3055   0.0000
+alpha1     0.0296      0.0104   2.8315   0.0046
+alpha2     0.0940      0.0161   5.8446   0.0000
+alpha3     0.0822      0.0159   5.1803   0.0000
+alpha4     0.0954      0.0173   5.5100   0.0000
+alpha5     0.1073      0.0176   6.0994   0.0000
+alpha6     0.0793      0.0155   5.1111   0.0000
+alpha7     0.0629      0.0152   4.1315   0.0000
+alpha8     0.0930      0.0170   5.4795   0.0000
+alpha9     0.0612      0.0158   3.8802   0.0001
+alpha10    0.0792      0.0157   5.0482   0.0000
+alpha11    0.0650      0.0155   4.1805   0.0000
+shape      6.0330      0.4027  14.9830   0.0000
+Ljung-Box Q(10) on z: 18.1 (p 0.054) | on z^2: 18.8 (p 0.043) | ARCH-LM(12) on z: 19.7 (p 0.073)
+== GARCH(2,1) ==
+        Estimate  Std. Error  t value Pr(>|t|)
+mu        0.0637      0.0083   7.6615    0e+00
+omega     0.0114      0.0024   4.7348    0e+00
+alpha1    0.0292      0.0101   2.8791    4e-03
+alpha2    0.0476      0.0131   3.6455    3e-04
+beta1     0.9150      0.0089 103.0568    0e+00
+shape     6.1550      0.4144  14.8520    0e+00
+Ljung-Box Q(10) on z: 19.9 (p 0.030) | on z^2: 18.0 (p 0.055) | ARCH-LM(12) on z: 18.4 (p 0.104)
+== ARMA(2,1)-GARCH(2,1) ==
+        Estimate  Std. Error  t value Pr(>|t|)
+mu        0.0138      0.0045   3.0620   0.0022
+ar1       0.8154      0.0603  13.5150   0.0000
+ar2      -0.0270      0.0121  -2.2393   0.0251
+ma1      -0.8255      0.0597 -13.8391   0.0000
+omega     0.0112      0.0024   4.7016   0.0000
+alpha1    0.0281      0.0101   2.7855   0.0053
+alpha2    0.0490      0.0130   3.7572   0.0002
+beta1     0.9149      0.0089 103.1862   0.0000
+shape     6.0455      0.4041  14.9618   0.0000
+Ljung-Box Q(10) on z: 17.2 (p 0.070) | on z^2: 18.4 (p 0.049) | ARCH-LM(12) on z: 18.7 (p 0.096)

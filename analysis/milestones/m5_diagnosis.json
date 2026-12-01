@@ -1,0 +1,20 @@
+{
+  "S1": {
+    "M5 design: stage 2 = return head only": 0.16959673004502024,
+    "Fix: stage 2 = cells + return head": 0.11993606307517964,
+    "vanilla (M5 run)": 0.14523272553584773,
+    "noise std": 0.1
+  },
+  "S2": {
+    "M5 design: stage 2 = return head only": 0.14331622461447382,
+    "Fix: stage 2 = cells + return head": 0.11717766668749098,
+    "vanilla (M5 run)": 0.11146367770472564,
+    "noise std": 0.1
+  },
+  "S3": {
+    "M5 design: stage 2 = return head only": 0.07316364917094935,
+    "Fix: stage 2 = cells + return head": 0.07583659879025234,
+    "vanilla (M5 run)": 0.060901231241145215,
+    "noise std": 0.05
+  }
+}

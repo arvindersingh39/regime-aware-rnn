@@ -1,0 +1,745 @@
+{
+  "data": "S3",
+  "splits": {
+    "train": 2999,
+    "val": 1000,
+    "test": 1000
+  },
+  "selected": {
+    "Regime-aware RNN (joint stage 2)": {
+      "n_h": 8,
+      "tau": 16,
+      "eta": 0.001,
+      "lam": 0.1,
+      "val_L1": 0.04738468378459827,
+      "val_L2": 0.0035068827980294084,
+      "epochs": {
+        "stage1": 33,
+        "stage2": 60
+      }
+    },
+    "Regime-aware RNN (head-only stage 2)": {
+      "n_h": 16,
+      "tau": 16,
+      "eta": 0.001,
+      "lam": null,
+      "val_L1": 0.047253663506997806,
+      "val_L2": 0.004557256619959183,
+      "epochs": {
+        "stage1": 23,
+        "stage2": 60
+      }
+    },
+    "Vanilla RNN": {
+      "n_h": 8,
+      "tau": 16,
+      "eta": 0.001,
+      "lam": null,
+      "val_L1": NaN,
+      "val_L2": 0.0034485409025981823,
+      "epochs": {
+        "stage2": 60
+      }
+    }
+  },
+  "arma_order": [
+    2,
+    3
+  ],
+  "msar_order": 2,
+  "returns": {
+    "train": {
+      "Zero": {
+        "rmse": 0.1846760329967442,
+        "mae": 0.1634589902162334,
+        "n": 2999,
+        "log_score": 0.2702136287855401
+      },
+      "Training mean": {
+        "rmse": 0.18441023263521278,
+        "mae": 0.16321293249749227,
+        "n": 2999,
+        "log_score": 0.2716539446803989
+      },
+      "ARMA(2, 3)": {
+        "rmse": 0.05989047088318606,
+        "mae": 0.04772353044289398,
+        "n": 2999,
+        "log_score": 1.3962993370643768
+      },
+      "MS-AR(2), 2 regimes": {
+        "rmse": 0.06480260968946742,
+        "mae": 0.052072466231984534,
+        "n": 2999,
+        "log_score": 1.317470870244562
+      },
+      "Regime-aware RNN (joint stage 2)": {
+        "rmse": 0.058217698822052355,
+        "mae": 0.04627304404161908,
+        "n": 2999,
+        "log_score": 1.384414733390249
+      },
+      "Regime-aware RNN (head-only stage 2)": {
+        "rmse": 0.07037156972942148,
+        "mae": 0.05630828677706492,
+        "n": 2999,
+        "log_score": 1.2225980073585572
+      },
+      "Vanilla RNN": {
+        "rmse": 0.05992765281036997,
+        "mae": 0.04787908217334233,
+        "n": 2999,
+        "log_score": 1.3956786975946336
+      }
+    },
+    "val": {
+      "Zero": {
+        "rmse": 0.18460175620600974,
+        "mae": 0.16394226364957226,
+        "n": 1000,
+        "log_score": 0.2706157483916885
+      },
+      "Training mean": {
+        "rmse": 0.1848283397244124,
+        "mae": 0.1639430857343873,
+        "n": 1000,
+        "log_score": 0.2693841082225416
+      },
+      "ARMA(2, 3)": {
+        "rmse": 0.05856649454054486,
+        "mae": 0.04682301318982708,
+        "n": 1000,
+        "log_score": 1.4181616132710428
+      },
+      "MS-AR(2), 2 regimes": {
+        "rmse": 0.06427261640318996,
+        "mae": 0.05144139245539552,
+        "n": 1000,
+        "log_score": 1.325616005027404
+      },
+      "Regime-aware RNN (joint stage 2)": {
+        "rmse": 0.05921893952131707,
+        "mae": 0.0469018523089166,
+        "n": 1000,
+        "log_score": 1.3719078072860724
+      },
+      "Regime-aware RNN (head-only stage 2)": {
+        "rmse": 0.06750745603234641,
+        "mae": 0.053534156143565576,
+        "n": 1000,
+        "log_score": 1.2533201614960858
+      },
+      "Vanilla RNN": {
+        "rmse": 0.05872427864689512,
+        "mae": 0.046909601412926064,
+        "n": 1000,
+        "log_score": 1.4155575341746498
+      }
+    },
+    "test": {
+      "Zero": {
+        "rmse": 0.18711618491110035,
+        "mae": 0.16748060764050451,
+        "n": 1000,
+        "log_score": 0.25691318627690757
+      },
+      "Training mean": {
+        "rmse": 0.18888897872851632,
+        "mae": 0.16907412016420903,
+        "n": 1000,
+        "log_score": 0.24707215561495224
+      },
+      "ARMA(2, 3)": {
+        "rmse": 0.05920368113169917,
+        "mae": 0.04788363676158204,
+        "n": 1000,
+        "log_score": 1.407701015576753
+      },
+      "MS-AR(2), 2 regimes": {
+        "rmse": 0.0629695761289263,
+        "mae": 0.05043794162528231,
+        "n": 1000,
+        "log_score": 1.345357225354263
+      },
+      "Regime-aware RNN (joint stage 2)": {
+        "rmse": 0.058581087002113265,
+        "mae": 0.04664708308382967,
+        "n": 1000,
+        "log_score": 1.3828398045727448
+      },
+      "Regime-aware RNN (head-only stage 2)": {
+        "rmse": 0.07235399014431332,
+        "mae": 0.056953879162457505,
+        "n": 1000,
+        "log_score": 1.1995197440931356
+      },
+      "Vanilla RNN": {
+        "rmse": 0.05908308334974985,
+        "mae": 0.047658382878105955,
+        "n": 1000,
+        "log_score": 1.4096725401501076
+      }
+    }
+  },
+  "regimes": {
+    "train": {
+      "counted chain (untrained head)": {
+        "log_loss": 0.0620464274257711,
+        "brier": 0.02241659671969965,
+        "accuracy": 0.9886628876292097,
+        "n": 2999,
+        "n_switch": 34,
+        "log_loss_switch": 4.4498390025570735,
+        "accuracy_switch": 0.0,
+        "confusion": [
+          [
+            1400,
+            17
+          ],
+          [
+            17,
+            1565
+          ]
+        ],
+        "log_loss_regime0": 0.06631492758704989,
+        "recall_regime0": 0.9880028228652082,
+        "log_loss_regime1": 0.058223124816079545,
+        "recall_regime1": 0.9892541087231352
+      },
+      "Persistence": {
+        "log_loss": 0.07930315537661484,
+        "brier": 0.02263087629209737,
+        "accuracy": 0.9886628876292097,
+        "n": 2999,
+        "n_switch": 34,
+        "log_loss_switch": 6.907755278982137,
+        "accuracy_switch": 0.0,
+        "confusion": [
+          [
+            1400,
+            17
+          ],
+          [
+            17,
+            1565
+          ]
+        ],
+        "log_loss_regime0": 0.08386206083960007,
+        "recall_regime0": 0.9880028228652082,
+        "log_loss_regime1": 0.0752197362609068,
+        "recall_regime1": 0.9892541087231352
+      },
+      "Logistic regression": {
+        "log_loss": 0.06374721979991385,
+        "brier": 0.022529649646619403,
+        "accuracy": 0.9886628876292097,
+        "n": 2999,
+        "n_switch": 34,
+        "log_loss_switch": 3.9326478842511685,
+        "accuracy_switch": 0.0,
+        "confusion": [
+          [
+            1400,
+            17
+          ],
+          [
+            17,
+            1565
+          ]
+        ],
+        "log_loss_regime0": 0.06825970227390125,
+        "recall_regime0": 0.9880028228652082,
+        "log_loss_regime1": 0.05970538183174688,
+        "recall_regime1": 0.9892541087231352
+      },
+      "Regime-aware RNN (joint stage 2)": {
+        "log_loss": 0.06172865671594253,
+        "brier": 0.02240024727876036,
+        "accuracy": 0.9886628876292097,
+        "n": 2999,
+        "n_switch": 34,
+        "log_loss_switch": 4.416524459764048,
+        "accuracy_switch": 0.0,
+        "confusion": [
+          [
+            1400,
+            17
+          ],
+          [
+            17,
+            1565
+          ]
+        ],
+        "log_loss_regime0": 0.06635219173689048,
+        "recall_regime0": 0.9880028228652082,
+        "log_loss_regime1": 0.05758734879894933,
+        "recall_regime1": 0.9892541087231352
+      },
+      "Regime-aware RNN (head-only stage 2)": {
+        "log_loss": 0.061475071712568226,
+        "brier": 0.022389865790936648,
+        "accuracy": 0.9886628876292097,
+        "n": 2999,
+        "n_switch": 34,
+        "log_loss_switch": 4.4462230125714335,
+        "accuracy_switch": 0.0,
+        "confusion": [
+          [
+            1400,
+            17
+          ],
+          [
+            17,
+            1565
+          ]
+        ],
+        "log_loss_regime0": 0.06589466370705169,
+        "recall_regime0": 0.9880028228652082,
+        "log_loss_regime1": 0.05751643589955744,
+        "recall_regime1": 0.9892541087231352
+      }
+    },
+    "val": {
+      "counted chain (untrained head)": {
+        "log_loss": 0.047339572098084065,
+        "brier": 0.015903309889300745,
+        "accuracy": 0.992,
+        "n": 1000,
+        "n_switch": 8,
+        "log_loss_switch": 4.4498390025570735,
+        "accuracy_switch": 0.0,
+        "confusion": [
+          [
+            548,
+            4
+          ],
+          [
+            4,
+            444
+          ]
+        ],
+        "log_loss_regime0": 0.044972156352486685,
+        "recall_regime0": 0.9927536231884058,
+        "log_loss_regime1": 0.050256566498909416,
+        "recall_regime1": 0.9910714285714286
+      },
+      "Persistence": {
+        "log_loss": 0.05625453856277197,
+        "brier": 0.01597,
+        "accuracy": 0.992,
+        "n": 1000,
+        "n_switch": 8,
+        "log_loss_switch": 6.907755278982137,
+        "accuracy_switch": 0.0,
+        "confusion": [
+          [
+            548,
+            4
+          ],
+          [
+            4,
+            444
+          ]
+        ],
+        "log_loss_regime0": 0.05104944800494987,
+        "recall_regime0": 0.9927536231884058,
+        "log_loss_regime1": 0.0626679537143742,
+        "recall_regime1": 0.9910714285714286
+      },
+      "Logistic regression": {
+        "log_loss": 0.050632147654222456,
+        "brier": 0.01611071186159917,
+        "accuracy": 0.992,
+        "n": 1000,
+        "n_switch": 8,
+        "log_loss_switch": 3.895698636542464,
+        "accuracy_switch": 0.0,
+        "confusion": [
+          [
+            548,
+            4
+          ],
+          [
+            4,
+            444
+          ]
+        ],
+        "log_loss_regime0": 0.049188525572972326,
+        "recall_regime0": 0.9927536231884058,
+        "log_loss_regime1": 0.052410896290048505,
+        "recall_regime1": 0.9910714285714286
+      },
+      "Regime-aware RNN (joint stage 2)": {
+        "log_loss": 0.04738468378459827,
+        "brier": 0.015904936537025703,
+        "accuracy": 0.992,
+        "n": 1000,
+        "n_switch": 8,
+        "log_loss_switch": 4.448119719725082,
+        "accuracy_switch": 0.0,
+        "confusion": [
+          [
+            548,
+            4
+          ],
+          [
+            4,
+            444
+          ]
+        ],
+        "log_loss_regime0": 0.04554474001099694,
+        "recall_regime0": 0.9927536231884058,
+        "log_loss_regime1": 0.04965175736278561,
+        "recall_regime1": 0.9910714285714286
+      },
+      "Regime-aware RNN (head-only stage 2)": {
+        "log_loss": 0.047253663506997806,
+        "brier": 0.015897486864344966,
+        "accuracy": 0.992,
+        "n": 1000,
+        "n_switch": 8,
+        "log_loss_switch": 4.504587137923332,
+        "accuracy_switch": 0.0,
+        "confusion": [
+          [
+            548,
+            4
+          ],
+          [
+            4,
+            444
+          ]
+        ],
+        "log_loss_regime0": 0.0452517117405314,
+        "recall_regime0": 0.9927536231884058,
+        "log_loss_regime1": 0.049720354076393906,
+        "recall_regime1": 0.9910714285714286
+      }
+    },
+    "test": {
+      "counted chain (untrained head)": {
+        "log_loss": 0.051517605667309584,
+        "brier": 0.017844494377486902,
+        "accuracy": 0.991,
+        "n": 1000,
+        "n_switch": 9,
+        "log_loss_switch": 4.443723760735466,
+        "accuracy_switch": 0.0,
+        "confusion": [
+          [
+            390,
+            4
+          ],
+          [
+            5,
+            601
+          ]
+        ],
+        "log_loss_regime0": 0.05802682372754042,
+        "recall_regime0": 0.9898477157360406,
+        "log_loss_regime1": 0.047285539799766754,
+        "recall_regime1": 0.9917491749174917
+      },
+      "Persistence": {
+        "log_loss": 0.06316129334142052,
+        "brier": 0.017966000000000003,
+        "accuracy": 0.991,
+        "n": 1000,
+        "n_switch": 9,
+        "log_loss_switch": 6.907755278982137,
+        "accuracy_switch": 0.0,
+        "confusion": [
+          [
+            390,
+            4
+          ],
+          [
+            5,
+            601
+          ]
+        ],
+        "log_loss_regime0": 0.07111983818788359,
+        "recall_regime0": 0.9898477157360406,
+        "log_loss_regime1": 0.05798692589999074,
+        "recall_regime1": 0.9917491749174917
+      },
+      "Logistic regression": {
+        "log_loss": 0.055378109051418975,
+        "brier": 0.018103234676419184,
+        "accuracy": 0.991,
+        "n": 1000,
+        "n_switch": 9,
+        "log_loss_switch": 3.949819668884076,
+        "accuracy_switch": 0.0,
+        "confusion": [
+          [
+            390,
+            4
+          ],
+          [
+            5,
+            601
+          ]
+        ],
+        "log_loss_regime0": 0.060617246732847414,
+        "recall_regime0": 0.9898477157360406,
+        "log_loss_regime1": 0.05197180501431863,
+        "recall_regime1": 0.9917491749174917
+      },
+      "Regime-aware RNN (joint stage 2)": {
+        "log_loss": 0.0520286806691618,
+        "brier": 0.017869422805664302,
+        "accuracy": 0.991,
+        "n": 1000,
+        "n_switch": 9,
+        "log_loss_switch": 4.504299969484459,
+        "accuracy_switch": 0.0,
+        "confusion": [
+          [
+            390,
+            4
+          ],
+          [
+            5,
+            601
+          ]
+        ],
+        "log_loss_regime0": 0.05907710712256558,
+        "recall_regime0": 0.9898477157360406,
+        "log_loss_regime1": 0.047446040367773855,
+        "recall_regime1": 0.9917491749174917
+      },
+      "Regime-aware RNN (head-only stage 2)": {
+        "log_loss": 0.051761923533086875,
+        "brier": 0.017858756103417497,
+        "accuracy": 0.991,
+        "n": 1000,
+        "n_switch": 9,
+        "log_loss_switch": 4.51291534763605,
+        "accuracy_switch": 0.0,
+        "confusion": [
+          [
+            390,
+            4
+          ],
+          [
+            5,
+            601
+          ]
+        ],
+        "log_loss_regime0": 0.058082576931893504,
+        "recall_regime0": 0.9898477157360406,
+        "log_loss_regime1": 0.047652455811750545,
+        "recall_regime1": 0.9917491749174917
+      }
+    }
+  },
+  "dm_returns_vs_zero": {
+    "train": {
+      "Training mean": {
+        "stat": -1.470423818090585,
+        "p_value": 0.14155194371897412,
+        "mean_diff": -9.81032628412611e-05,
+        "T": 2999
+      },
+      "ARMA(2, 3)": {
+        "stat": -58.88551571035126,
+        "p_value": 0.0,
+        "mean_diff": -0.0305183686608048,
+        "T": 2999
+      },
+      "MS-AR(2), 2 regimes": {
+        "stat": -57.25095505674148,
+        "p_value": 0.0,
+        "mean_diff": -0.0299058589408491,
+        "T": 2999
+      },
+      "Regime-aware RNN (joint stage 2)": {
+        "stat": -58.629648059554164,
+        "p_value": 0.0,
+        "mean_diff": -0.030715936707279363,
+        "T": 2999
+      },
+      "Regime-aware RNN (head-only stage 2)": {
+        "stat": -55.83101038697101,
+        "p_value": 0.0,
+        "mean_diff": -0.02915307933723173,
+        "T": 2999
+      },
+      "Vanilla RNN": {
+        "stat": -60.29634697357443,
+        "p_value": 0.0,
+        "mean_diff": -0.030513913592054312,
+        "T": 2999
+      }
+    },
+    "val": {
+      "Training mean": {
+        "stat": 0.7235010215187679,
+        "p_value": 0.46954149495676367,
+        "mean_diff": 8.370677093974821e-05,
+        "T": 1000
+      },
+      "ARMA(2, 3)": {
+        "stat": -34.78846720438081,
+        "p_value": 2.3241351282144374e-174,
+        "mean_diff": -0.030647774111575387,
+        "T": 1000
+      },
+      "MS-AR(2), 2 regimes": {
+        "stat": -33.93259294046509,
+        "p_value": 1.6780632111618014e-168,
+        "mean_diff": -0.029946839175031457,
+        "T": 1000
+      },
+      "Regime-aware RNN (joint stage 2)": {
+        "stat": -34.44486055888034,
+        "p_value": 5.209322334122647e-172,
+        "mean_diff": -0.03057092559631365,
+        "T": 1000
+      },
+      "Regime-aware RNN (head-only stage 2)": {
+        "stat": -33.40114005487364,
+        "p_value": 7.383629281949467e-165,
+        "mean_diff": -0.029520551774383876,
+        "T": 1000
+      },
+      "Vanilla RNN": {
+        "stat": -35.58790242197681,
+        "p_value": 8.06513742736872e-180,
+        "mean_diff": -0.030629267491744876,
+        "T": 1000
+      }
+    },
+    "test": {
+      "Training mean": {
+        "stat": 5.752018667887974,
+        "p_value": 1.1716160749841917e-08,
+        "mean_diff": 0.0006665796294167772,
+        "T": 1000
+      },
+      "ARMA(2, 3)": {
+        "stat": -36.028104737498175,
+        "p_value": 8.061264853956135e-183,
+        "mean_diff": -0.03150739079614119,
+        "T": 1000
+      },
+      "MS-AR(2), 2 regimes": {
+        "stat": -35.00885077858501,
+        "p_value": 7.241893942319884e-176,
+        "mean_diff": -0.03104729913782846,
+        "T": 1000
+      },
+      "Regime-aware RNN (joint stage 2)": {
+        "stat": -35.197639575643144,
+        "p_value": 3.716926160563577e-177,
+        "mean_diff": -0.03158072290133594,
+        "T": 1000
+      },
+      "Regime-aware RNN (head-only stage 2)": {
+        "stat": -33.597732067879086,
+        "p_value": 3.311855551024748e-166,
+        "mean_diff": -0.029777366765881715,
+        "T": 1000
+      },
+      "Vanilla RNN": {
+        "stat": -36.6333645367572,
+        "p_value": 6.154473312773794e-187,
+        "mean_diff": -0.03152165591757162,
+        "T": 1000
+      }
+    }
+  },
+  "dm_regime_vs_start": {
+    "train": {
+      "Persistence": {
+        "stat": 3.6143440085131138,
+        "p_value": 0.0003060612290358149,
+        "mean_diff": 0.017256727950843695,
+        "T": 2999
+      },
+      "Logistic regression": {
+        "stat": 1.609793894129273,
+        "p_value": 0.10754813855643651,
+        "mean_diff": 0.0017007923741427368,
+        "T": 2999
+      },
+      "Regime-aware RNN (joint stage 2)": {
+        "stat": -1.1526570087061552,
+        "p_value": 0.24914309105971794,
+        "mean_diff": -0.00031777070982858744,
+        "T": 2999
+      },
+      "Regime-aware RNN (head-only stage 2)": {
+        "stat": -2.027283683461882,
+        "p_value": 0.0427217178203905,
+        "mean_diff": -0.0005713557132028906,
+        "T": 2999
+      }
+    },
+    "val": {
+      "Persistence": {
+        "stat": 1.2808953614931167,
+        "p_value": 0.20052769767183848,
+        "mean_diff": 0.008914966464687885,
+        "T": 1000
+      },
+      "Logistic regression": {
+        "stat": 1.9709783721439333,
+        "p_value": 0.04900205930871239,
+        "mean_diff": 0.0032925755561383843,
+        "T": 1000
+      },
+      "Regime-aware RNN (joint stage 2)": {
+        "stat": 0.10365193659760671,
+        "p_value": 0.9174663740790244,
+        "mean_diff": 4.511168651420003e-05,
+        "T": 1000
+      },
+      "Regime-aware RNN (head-only stage 2)": {
+        "stat": -0.15891278679296772,
+        "p_value": 0.8737697055721391,
+        "mean_diff": -8.59085910862713e-05,
+        "T": 1000
+      }
+    },
+    "test": {
+      "Persistence": {
+        "stat": 1.5743130694611576,
+        "p_value": 0.11573170763353824,
+        "mean_diff": 0.011643687674110921,
+        "T": 1000
+      },
+      "Logistic regression": {
+        "stat": 2.500978074324465,
+        "p_value": 0.01254426258236887,
+        "mean_diff": 0.0038605033841093836,
+        "T": 1000
+      },
+      "Regime-aware RNN (joint stage 2)": {
+        "stat": 1.1590799314600655,
+        "p_value": 0.24670057999176345,
+        "mean_diff": 0.0005110750018522034,
+        "T": 1000
+      },
+      "Regime-aware RNN (head-only stage 2)": {
+        "stat": 0.5923259663056029,
+        "p_value": 0.5537663675979105,
+        "mean_diff": 0.0002443178657772838,
+        "T": 1000
+      }
+    }
+  },
+  "wall_time_s": 591.0571797080338,
+  "noise_std": 0.05,
+  "P": [
+    [
+      0.9876586741889986,
+      0.01234132581100141
+    ],
+    [
+      0.011054958938723942,
+      0.988945041061276
+    ]
+  ]
+}

@@ -1,0 +1,85 @@
+split,model,transition,days,correct,accuracy
+val,KNS forecast,calm -> calm,1271,1110,0.8733280881195908
+val,KNS forecast,calm -> turbulent,17,0,0.0
+val,KNS forecast,turbulent -> calm,18,0,0.0
+val,KNS forecast,turbulent -> turbulent,797,687,0.8619824341279799
+val,KNS forecast,turbulent -> crisis,7,0,0.0
+val,KNS forecast,crisis -> turbulent,7,0,0.0
+val,KNS forecast,crisis -> crisis,147,97,0.6598639455782312
+val,Persistence,calm -> calm,1271,1106,0.8701809598741149
+val,Persistence,calm -> turbulent,17,0,0.0
+val,Persistence,turbulent -> calm,18,0,0.0
+val,Persistence,turbulent -> turbulent,797,687,0.8619824341279799
+val,Persistence,turbulent -> crisis,7,0,0.0
+val,Persistence,crisis -> turbulent,7,0,0.0
+val,Persistence,crisis -> crisis,147,98,0.6666666666666666
+val,Logistic regression,calm -> calm,1271,1117,0.8788355625491738
+val,Logistic regression,calm -> turbulent,17,0,0.0
+val,Logistic regression,turbulent -> calm,18,0,0.0
+val,Logistic regression,turbulent -> turbulent,797,689,0.8644918444165621
+val,Logistic regression,turbulent -> crisis,7,0,0.0
+val,Logistic regression,crisis -> turbulent,7,0,0.0
+val,Logistic regression,crisis -> crisis,147,90,0.6122448979591837
+val,Counted chain,calm -> calm,1271,1106,0.8701809598741149
+val,Counted chain,calm -> turbulent,17,0,0.0
+val,Counted chain,turbulent -> calm,18,0,0.0
+val,Counted chain,turbulent -> turbulent,797,687,0.8619824341279799
+val,Counted chain,turbulent -> crisis,7,0,0.0
+val,Counted chain,crisis -> turbulent,7,0,0.0
+val,Counted chain,crisis -> crisis,147,98,0.6666666666666666
+val,Regime-aware RNN (joint),calm -> calm,1271,1125,0.8851298190401259
+val,Regime-aware RNN (joint),calm -> turbulent,17,0,0.0
+val,Regime-aware RNN (joint),turbulent -> calm,18,0,0.0
+val,Regime-aware RNN (joint),turbulent -> turbulent,797,681,0.8544542032622334
+val,Regime-aware RNN (joint),turbulent -> crisis,7,0,0.0
+val,Regime-aware RNN (joint),crisis -> turbulent,7,0,0.0
+val,Regime-aware RNN (joint),crisis -> crisis,147,97,0.6598639455782312
+val,Regime-aware RNN (head-only),calm -> calm,1271,1119,0.8804091266719118
+val,Regime-aware RNN (head-only),calm -> turbulent,17,0,0.0
+val,Regime-aware RNN (head-only),turbulent -> calm,18,0,0.0
+val,Regime-aware RNN (head-only),turbulent -> turbulent,797,679,0.8519447929736512
+val,Regime-aware RNN (head-only),turbulent -> crisis,7,0,0.0
+val,Regime-aware RNN (head-only),crisis -> turbulent,7,0,0.0
+val,Regime-aware RNN (head-only),crisis -> crisis,147,96,0.6530612244897959
+test,KNS forecast,calm -> calm,319,278,0.8714733542319749
+test,KNS forecast,calm -> turbulent,5,0,0.0
+test,KNS forecast,turbulent -> calm,5,0,0.0
+test,KNS forecast,turbulent -> turbulent,158,125,0.7911392405063291
+test,KNS forecast,turbulent -> crisis,1,0,0.0
+test,KNS forecast,crisis -> turbulent,1,0,0.0
+test,KNS forecast,crisis -> crisis,12,12,1.0
+test,Persistence,calm -> calm,319,278,0.8714733542319749
+test,Persistence,calm -> turbulent,5,0,0.0
+test,Persistence,turbulent -> calm,5,0,0.0
+test,Persistence,turbulent -> turbulent,158,125,0.7911392405063291
+test,Persistence,turbulent -> crisis,1,0,0.0
+test,Persistence,crisis -> turbulent,1,0,0.0
+test,Persistence,crisis -> crisis,12,12,1.0
+test,Logistic regression,calm -> calm,319,281,0.8808777429467085
+test,Logistic regression,calm -> turbulent,5,0,0.0
+test,Logistic regression,turbulent -> calm,5,0,0.0
+test,Logistic regression,turbulent -> turbulent,158,125,0.7911392405063291
+test,Logistic regression,turbulent -> crisis,1,0,0.0
+test,Logistic regression,crisis -> turbulent,1,0,0.0
+test,Logistic regression,crisis -> crisis,12,11,0.9166666666666666
+test,Counted chain,calm -> calm,319,278,0.8714733542319749
+test,Counted chain,calm -> turbulent,5,0,0.0
+test,Counted chain,turbulent -> calm,5,0,0.0
+test,Counted chain,turbulent -> turbulent,158,125,0.7911392405063291
+test,Counted chain,turbulent -> crisis,1,0,0.0
+test,Counted chain,crisis -> turbulent,1,0,0.0
+test,Counted chain,crisis -> crisis,12,12,1.0
+test,Regime-aware RNN (joint),calm -> calm,319,282,0.8840125391849529
+test,Regime-aware RNN (joint),calm -> turbulent,5,0,0.0
+test,Regime-aware RNN (joint),turbulent -> calm,5,0,0.0
+test,Regime-aware RNN (joint),turbulent -> turbulent,158,122,0.7721518987341772
+test,Regime-aware RNN (joint),turbulent -> crisis,1,0,0.0
+test,Regime-aware RNN (joint),crisis -> turbulent,1,0,0.0
+test,Regime-aware RNN (joint),crisis -> crisis,12,12,1.0
+test,Regime-aware RNN (head-only),calm -> calm,319,279,0.8746081504702194
+test,Regime-aware RNN (head-only),calm -> turbulent,5,0,0.0
+test,Regime-aware RNN (head-only),turbulent -> calm,5,0,0.0
+test,Regime-aware RNN (head-only),turbulent -> turbulent,158,125,0.7911392405063291
+test,Regime-aware RNN (head-only),turbulent -> crisis,1,0,0.0
+test,Regime-aware RNN (head-only),crisis -> turbulent,1,0,0.0
+test,Regime-aware RNN (head-only),crisis -> crisis,12,12,1.0

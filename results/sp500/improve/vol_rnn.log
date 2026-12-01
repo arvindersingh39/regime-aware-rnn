@@ -1,0 +1,26 @@
+regime  n_h= 8 lam=0.1 seed=0 epochs=58 nu= 4.50 val log score -1.2600  (45 s)
+regime  n_h= 8 lam=0.1 seed=1 epochs=80 nu= 4.79 val log score -1.2563  (61 s)
+regime  n_h= 8 lam=0.1 seed=2 epochs=35 nu= 4.27 val log score -1.2580  (27 s)
+regime  n_h= 8 lam=1.0 seed=0 epochs=48 nu= 4.39 val log score -1.2623  (37 s)
+regime  n_h= 8 lam=1.0 seed=1 epochs=41 nu= 4.31 val log score -1.2603  (31 s)
+regime  n_h= 8 lam=1.0 seed=2 epochs=31 nu= 4.22 val log score -1.2691  (24 s)
+regime  n_h=16 lam=0.1 seed=0 epochs=77 nu= 4.74 val log score -1.2527  (60 s)
+regime  n_h=16 lam=0.1 seed=1 epochs=45 nu= 4.39 val log score -1.2603  (36 s)
+regime  n_h=16 lam=0.1 seed=2 epochs=80 nu= 4.78 val log score -1.2560  (64 s)
+regime  n_h=16 lam=1.0 seed=0 epochs=22 nu= 4.15 val log score -1.2645  (18 s)
+regime  n_h=16 lam=1.0 seed=1 epochs=40 nu= 4.32 val log score -1.2645  (31 s)
+regime  n_h=16 lam=1.0 seed=2 epochs=44 nu= 4.37 val log score -1.2604  (34 s)
+vanilla n_h= 8 lam=0.0 seed=0 epochs=80 nu= 4.52 val log score -1.2630  (38 s)
+vanilla n_h= 8 lam=0.0 seed=1 epochs=80 nu= 4.51 val log score -1.2558  (38 s)
+vanilla n_h= 8 lam=0.0 seed=2 epochs=80 nu= 4.54 val log score -1.2584  (38 s)
+vanilla n_h=16 lam=0.0 seed=0 epochs=71 nu= 4.46 val log score -1.2528  (34 s)
+vanilla n_h=16 lam=0.0 seed=1 epochs=80 nu= 4.58 val log score -1.2499  (39 s)
+vanilla n_h=16 lam=0.0 seed=2 epochs=80 nu= 4.59 val log score -1.2609  (39 s)
+   arch  n_h  lam  val_logscore
+ regime    8  0.1     -1.258098
+ regime    8  1.0     -1.263891
+ regime   16  0.1     -1.256318
+ regime   16  1.0     -1.263117
+vanilla    8  0.0     -1.259074
+vanilla   16  0.0     -1.254529
+chosen: {'regime': {'n_h': 16, 'lam': 0.1}, 'vanilla': {'n_h': 16, 'lam': 0.0}}

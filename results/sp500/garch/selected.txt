@@ -1,0 +1,3 @@
+ARCH(11)
+GARCH(2,1)
+ARMA(2,1)-GARCH(2,1)

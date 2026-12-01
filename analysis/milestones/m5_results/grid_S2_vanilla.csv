@@ -1,0 +1,5 @@
+model,n_h,tau,eta,best_val_stage1,best_val_stage2,epochs_stage1,epochs_stage2,status
+vanilla,8,8,0.001,,0.011622055752914341,,30,ok
+vanilla,8,16,0.001,,0.011914611196638942,,30,ok
+vanilla,16,8,0.001,,0.01175830095694021,,30,ok
+vanilla,16,16,0.001,,0.012184980135431995,,30,ok
