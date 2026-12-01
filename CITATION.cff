@@ -1,0 +1,29 @@
+cff-version: 1.2.0
+message: "If you use this work, please cite it as below."
+title: "Regime-aware RNN for Time-series Forecasting"
+type: software
+authors:
+  - family-names: Singh
+    given-names: Arvinder
+repository-code: "https://github.com/arvindersingh39/regime-aware-rnn"
+license: MIT
+version: 0.1.0
+date-released: 2026-12-01
+keywords: [time series, volatility forecasting, regime switching, recurrent neural network, GARCH, Markov switching]
+references:
+  - type: article
+    title: "Markovian RNN: An adaptive time series prediction network with HMM-based switching for nonstationary environments"
+    authors:
+      - family-names: Ilhan
+        given-names: Fatih
+      - family-names: Karaahmetoglu
+        given-names: Oguzhan
+      - family-names: Balaban
+        given-names: Ismail
+      - family-names: Kozat
+        given-names: Suleyman Serdar
+    journal: "IEEE Transactions on Neural Networks and Learning Systems"
+    year: 2023
+    identifiers:
+      - type: other
+        value: "arXiv:2006.10119"
