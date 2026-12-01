@@ -26,7 +26,7 @@ The series was taken to be a **level** (a price, index or stock of something) be
 | Maximum | 12.74 | 2,049 |
 | Skewness | 0.0134 | 0.492 |
 | Excess kurtosis | 12.72 | -0.749 |
-| Jarque–Bera p-value | < 0.0001 | < 0.0001 |
+| Jarque–Bera p-value | < 0.001 | < 0.001 |
 
 Tails are **fatter than normal** (excess kurtosis 12.72; Jarque–Bera rejects normality), so large moves happen more often than a normal model allows.
 
@@ -47,7 +47,7 @@ Rolling volatility ranges from 0.308 (around 02 Jan 2001) to 3.948 (around 10 Ma
 | Test | H0 | Statistic | p-value | Decision (5%) | Conclusion |
 | --- | --- | --- | --- | --- | --- |
 | Ljung–Box Q(10) on values | No autocorrelation up to lag 10 | 20.33 | 0.026 | Reject H0 | autocorrelated |
-| Ljung–Box Q(10) on squared values | No autocorrelation up to lag 10 | 914.53 | < 0.0001 | Reject H0 | autocorrelated |
+| Ljung–Box Q(10) on squared values | No autocorrelation up to lag 10 | 914.53 | < 0.001 | Reject H0 | autocorrelated |
 
 The log change (%) is autocorrelated, so past values help predict the mean. The **squares are strongly autocorrelated**: big moves follow big moves (volatility clustering).
 
@@ -69,8 +69,8 @@ The log change (%) is autocorrelated, so past values help predict the mean. The 
 
 | Series | Test | H0 | Statistic | p-value | Decision (5%) |
 | --- | --- | --- | --- | --- | --- |
-| Log change (%) | Augmented Dickey–Fuller (7 lags) | Unit root (non-stationary) | -29.34 | < 0.0001 | Reject H0 |
-| Log change (%) | Phillips–Perron Z(t) (lag 34) | Unit root (non-stationary) | -78.61 | < 0.0001 | Reject H0 |
+| Log change (%) | Augmented Dickey–Fuller (7 lags) | Unit root (non-stationary) | -29.34 | < 0.001 | Reject H0 |
+| Log change (%) | Phillips–Perron Z(t) (lag 34) | Unit root (non-stationary) | -78.61 | < 0.001 | Reject H0 |
 | Log change (%) | KPSS, level (lag 6) | Stationary | 0.0676 | > 0.10 | Do not reject H0 |
 
 **Log change (%):** stationary: ADF and PP reject a unit root and KPSS does not reject stationarity.
@@ -95,7 +95,7 @@ No meaningful seasonality over the day of week (seasonal strength 0.00; a cycle 
 
 | Test | H0 | Statistic | p-value | Decision (5%) | Conclusion |
 | --- | --- | --- | --- | --- | --- |
-| ARCH-LM (12 lags) | Constant conditional variance | 503.99 | < 0.0001 | Reject H0 | variance clusters (ARCH effects) |
+| ARCH-LM (12 lags) | Constant conditional variance | 503.99 | < 0.001 | Reject H0 | variance clusters (ARCH effects) |
 
 The conditional variance changes over time and can be predicted from recent squared moves, so a constant-variance model is not adequate.
 
@@ -135,17 +135,17 @@ BIC chooses **ARMA(0, 0)**. Its residuals still fail the Ljung–Box test (Q(10)
 
 | Regime | sd | Annualised vol (%) | Share of sample (%) | Long-run share (%) | Expected spell (trading days) |
 | --- | --- | --- | --- | --- | --- |
-| Calm | 0.545 | 8.659 | 56.00 | 54.32 | 31.57 |
-| Turbulent | 1.054 | 16.74 | 35.44 | 36.50 | 16.39 |
-| Crisis | 2.738 | 43.46 | 8.564 | 9.175 | 11.92 |
+| Calm | 0.545 | 8.658 | 56.00 | 54.32 | 31.54 |
+| Turbulent | 1.054 | 16.74 | 35.44 | 36.51 | 16.38 |
+| Crisis | 2.738 | 43.46 | 8.564 | 9.173 | 11.92 |
 
 Transition probabilities, p(regime tomorrow | regime today):
 
 | From \ to | Calm | Turbulent | Crisis |
 | --- | --- | --- | --- |
-| Calm | 0.968 | 0.0276 | 0.00405 |
-| Turbulent | 0.0459 | 0.939 | 0.0151 |
-| Crisis | 0.00477 | 0.0792 | 0.916 |
+| Calm | 0.968 | 0.0277 | 0.00404 |
+| Turbulent | 0.046 | 0.939 | 0.0151 |
+| Crisis | 0.00462 | 0.0792 | 0.916 |
 
 The highest-variance regime has an sd 5.0 times that of the lowest. Regimes are persistent when the diagonal is close to 1; the expected spell is 1 / (1 − p_ii).
 
@@ -165,7 +165,7 @@ After GARCH, the squared standardised residuals give Q(10) p 0.881: the model ha
 | Mean predictable from the past? | Yes | Ljung–Box Q(10) p 0.026 |
 | Stationary? | Stationary | on the log change (%) |
 | Seasonal (day of week)? | No | F_s = 0.00 |
-| Volatility clusters? | Yes | ARCH-LM p < 0.0001 |
+| Volatility clusters? | Yes | ARCH-LM p < 0.001 |
 | Mean model (BIC) | ARMA(0, 0) | residual Ljung–Box p 0.026 |
 | Distinct variance regimes? | 3 fitted | sd ratio 5.0 |
 | GARCH absorbs clustering? | Yes | Q(10) on z² p 0.881 |

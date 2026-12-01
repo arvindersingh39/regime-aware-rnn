@@ -197,7 +197,7 @@ def _transform(x: pd.Series, kind: str, name: str) -> tuple[pd.Series, str, str,
 UNIT_SUFFIX = {"ppm": "ppm", "mw": "MW", "kw": "kW", "kwh": "kWh", "mwh": "MWh", "usd": "USD", "eur": "EUR",
                "gbp": "GBP", "jpy": "JPY", "c": "°C", "degc": "°C", "f": "°F", "pct": "%", "percent": "%",
                "bn": "billions", "mn": "millions", "mm": "mm", "kg": "kg", "km": "km"}
-ACRONYMS = {"gdp", "co2", "sst", "cpi", "usd", "eur", "gbp", "fx", "vix", "spx", "spy", "etf", "nav", "ppi", "ch4"}
+ACRONYMS = {"gdp", "co2", "sst", "cpi", "usd", "eur", "gbp", "fx", "vix", "spx", "spy", "etf", "nav", "ppi", "ch4", "us", "uk", "eu", "s&p", "sp500", "crsp"}
 
 
 def pretty_name(raw: str) -> tuple[str, str]:

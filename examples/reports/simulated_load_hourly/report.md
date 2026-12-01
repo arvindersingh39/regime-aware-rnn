@@ -26,7 +26,7 @@ The series was taken to be a **level** (a price, index or stock of something) be
 | Maximum | 65.06 |
 | Skewness | -0.0837 |
 | Excess kurtosis | -0.89 |
-| Jarque–Bera p-value | < 0.0001 |
+| Jarque–Bera p-value | < 0.001 |
 
 The Jarque–Bera test rejects normality, but the tails are close to normal.
 
@@ -46,8 +46,8 @@ Rolling volatility ranges from 6.527 (around 25 Mar 2024 06:00) to 13.13 (around
 
 | Test | H0 | Statistic | p-value | Decision (5%) | Conclusion |
 | --- | --- | --- | --- | --- | --- |
-| Ljung–Box Q(10) on values | No autocorrelation up to lag 10 | 4,190 | < 0.0001 | Reject H0 | autocorrelated |
-| Ljung–Box Q(10) on squared values | No autocorrelation up to lag 10 | 2,497 | < 0.0001 | Reject H0 | autocorrelated |
+| Ljung–Box Q(10) on values | No autocorrelation up to lag 10 | 4,190 | < 0.001 | Reject H0 | autocorrelated |
+| Ljung–Box Q(10) on squared values | No autocorrelation up to lag 10 | 2,497 | < 0.001 | Reject H0 | autocorrelated |
 
 The load is autocorrelated, so past values help predict the mean. The **squares are strongly autocorrelated**: big moves follow big moves (volatility clustering).
 
@@ -79,7 +79,7 @@ ADF and PP test the null of a unit root, so a small p-value means stationary. KP
 | --- | --- |
 | STL seasonal strength F_s | 0.948 |
 | STL trend strength F_t | 0.829 |
-| Kruskal–Wallis across hour of day p-value | < 0.0001 |
+| Kruskal–Wallis across hour of day p-value | < 0.001 |
 
 The series is **seasonal** over the hour of day: seasonal strength 0.95 ≥ 0.64 and the group test rejects equal distributions.
 
@@ -87,7 +87,7 @@ The series is **seasonal** over the hour of day: seasonal strength 0.95 ≥ 0.64
 
 | Test | H0 | Statistic | p-value | Decision (5%) | Conclusion |
 | --- | --- | --- | --- | --- | --- |
-| ARCH-LM (12 lags) | Constant conditional variance | 1,031 | < 0.0001 | Reject H0 | variance clusters (ARCH effects) |
+| ARCH-LM (12 lags) | Constant conditional variance | 1,031 | < 0.001 | Reject H0 | variance clusters (ARCH effects) |
 
 The conditional variance changes over time and can be predicted from recent squared moves, so a constant-variance model is not adequate.
 
@@ -105,7 +105,7 @@ ARMA(p, q) with a constant, p, q ≤ 2, fitted to the series; the five best by B
 | (2,0) | -3,425 | 6,858 | 6,879 | 695.90 |
 | (1,1) | -3,449 | 6,905 | 6,926 | 743.45 |
 
-BIC chooses **ARMA(2, 2)**. Its residuals still fail the Ljung–Box test (Q(10) p < 0.0001). The series is seasonal, so a seasonal model (SARIMA, or STL plus ARMA) is needed to remove the remaining correlation.
+BIC chooses **ARMA(2, 2)**. Its residuals still fail the Ljung–Box test (Q(10) p < 0.001). The series is seasonal, so a seasonal model (SARIMA, or STL plus ARMA) is needed to remove the remaining correlation.
 
 ## 10. Residual diagnostics
 
@@ -118,10 +118,10 @@ BIC chooses **ARMA(2, 2)**. Its residuals still fail the Ljung–Box test (Q(10)
 | Question | Answer | Evidence |
 | --- | --- | --- |
 | Fat tails? | No | excess kurtosis -0.89 |
-| Mean predictable from the past? | Yes | Ljung–Box Q(10) p < 0.0001 |
+| Mean predictable from the past? | Yes | Ljung–Box Q(10) p < 0.001 |
 | Stationary? | Stationary | on the series |
 | Seasonal (hour of day)? | Yes | F_s = 0.95 |
-| Volatility clusters? | Yes | ARCH-LM p < 0.0001 |
-| Mean model (BIC) | ARMA(2, 2) | residual Ljung–Box p < 0.0001 |
+| Volatility clusters? | Yes | ARCH-LM p < 0.001 |
+| Mean model (BIC) | ARMA(2, 2) | residual Ljung–Box p < 0.001 |
 
 Automatic choices can be wrong for unusual data; every decision above is shown with its evidence. Re-run with `--kind`, `--value-col` or `--regimes` to override them.

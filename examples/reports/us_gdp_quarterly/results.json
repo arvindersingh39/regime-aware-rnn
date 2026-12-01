@@ -74,7 +74,7 @@
     ],
     "Log change (%)": [
       {
-        "test": "Augmented Dickey\u2013Fuller (1 lags)",
+        "test": "Augmented Dickey\u2013Fuller (1 lag)",
         "null": "Unit root (non-stationary)",
         "statistic": -6.97287134721623,
         "p_value": 8.575095844898663e-10,
@@ -216,7 +216,7 @@
     {
       "Question": "Mean predictable from the past?",
       "Answer": "Yes",
-      "Evidence": "Ljung\u2013Box Q(8) p < 0.0001"
+      "Evidence": "Ljung\u2013Box Q(8) p < 0.001"
     },
     {
       "Question": "Stationary?",

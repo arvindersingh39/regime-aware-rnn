@@ -26,7 +26,7 @@ The series was taken to be a **level** (a price, index or stock of something) be
 | Maximum | 1.900 | 373.90 |
 | Skewness | -0.369 | 0.247 |
 | Excess kurtosis | 0.621 | -1.201 |
-| Jarque–Bera p-value | < 0.0001 | < 0.0001 |
+| Jarque–Bera p-value | < 0.001 | < 0.001 |
 
 The Jarque–Bera test rejects normality, but the tails are close to normal.
 
@@ -46,8 +46,8 @@ Rolling volatility ranges from 2.88e-14 (around 18 Apr 1964) to 0.84 (around 04 
 
 | Test | H0 | Statistic | p-value | Decision (5%) | Conclusion |
 | --- | --- | --- | --- | --- | --- |
-| Ljung–Box Q(10) on values | No autocorrelation up to lag 10 | 708.42 | < 0.0001 | Reject H0 | autocorrelated |
-| Ljung–Box Q(10) on squared values | No autocorrelation up to lag 10 | 54.46 | < 0.0001 | Reject H0 | autocorrelated |
+| Ljung–Box Q(10) on values | No autocorrelation up to lag 10 | 708.42 | < 0.001 | Reject H0 | autocorrelated |
+| Ljung–Box Q(10) on squared values | No autocorrelation up to lag 10 | 54.46 | < 0.001 | Reject H0 | autocorrelated |
 
 The change is autocorrelated, so past values help predict the mean. The **squares are strongly autocorrelated**: big moves follow big moves (volatility clustering).
 
@@ -69,8 +69,8 @@ The change is autocorrelated, so past values help predict the mean. The **square
 
 | Series | Test | H0 | Statistic | p-value | Decision (5%) |
 | --- | --- | --- | --- | --- | --- |
-| Change | Augmented Dickey–Fuller (27 lags) | Unit root (non-stationary) | -15.73 | < 0.0001 | Reject H0 |
-| Change | Phillips–Perron Z(t) (lag 27) | Unit root (non-stationary) | -47.61 | < 0.0001 | Reject H0 |
+| Change | Augmented Dickey–Fuller (27 lags) | Unit root (non-stationary) | -15.73 | < 0.001 | Reject H0 |
+| Change | Phillips–Perron Z(t) (lag 27) | Unit root (non-stationary) | -47.61 | < 0.001 | Reject H0 |
 | Change | KPSS, level (lag 25) | Stationary | 0.0183 | > 0.10 | Do not reject H0 |
 
 **Change:** stationary: ADF and PP reject a unit root and KPSS does not reject stationarity.
@@ -87,7 +87,7 @@ ADF and PP test the null of a unit root, so a small p-value means stationary. KP
 | --- | --- |
 | STL seasonal strength F_s | 0.972 |
 | STL trend strength F_t | 1 |
-| Kruskal–Wallis across week of year p-value | < 0.0001 |
+| Kruskal–Wallis across week of year p-value | < 0.001 |
 
 The series is **seasonal** over the week of year: seasonal strength 0.97 ≥ 0.64 and the group test rejects equal distributions.
 
@@ -95,7 +95,7 @@ The series is **seasonal** over the week of year: seasonal strength 0.97 ≥ 0.6
 
 | Test | H0 | Statistic | p-value | Decision (5%) | Conclusion |
 | --- | --- | --- | --- | --- | --- |
-| ARCH-LM (12 lags) | Constant conditional variance | 54.11 | < 0.0001 | Reject H0 | variance clusters (ARCH effects) |
+| ARCH-LM (12 lags) | Constant conditional variance | 54.11 | < 0.001 | Reject H0 | variance clusters (ARCH effects) |
 
 The conditional variance changes over time and can be predicted from recent squared moves, so a constant-variance model is not adequate.
 
@@ -113,7 +113,7 @@ ARMA(p, q) with a constant, p, q ≤ 2, fitted to the change; the five best by B
 | (1,1) | -1,492 | 2,993 | 3,016 | 255.37 |
 | (2,0) | -1,561 | 3,131 | 3,153 | 392.93 |
 
-BIC chooses **ARMA(2, 2)**. Its residuals still fail the Ljung–Box test (Q(10) p < 0.0001). The series is seasonal, so a seasonal model (SARIMA, or STL plus ARMA) is needed to remove the remaining correlation.
+BIC chooses **ARMA(2, 2)**. Its residuals still fail the Ljung–Box test (Q(10) p < 0.001). The series is seasonal, so a seasonal model (SARIMA, or STL plus ARMA) is needed to remove the remaining correlation.
 
 ## 10. Residual diagnostics
 
@@ -126,10 +126,10 @@ BIC chooses **ARMA(2, 2)**. Its residuals still fail the Ljung–Box test (Q(10)
 | Question | Answer | Evidence |
 | --- | --- | --- |
 | Fat tails? | No | excess kurtosis 0.62 |
-| Mean predictable from the past? | Yes | Ljung–Box Q(10) p < 0.0001 |
+| Mean predictable from the past? | Yes | Ljung–Box Q(10) p < 0.001 |
 | Stationary? | Stationary | on the change |
 | Seasonal (week of year)? | Yes | F_s = 0.97 |
-| Volatility clusters? | Yes | ARCH-LM p < 0.0001 |
-| Mean model (BIC) | ARMA(2, 2) | residual Ljung–Box p < 0.0001 |
+| Volatility clusters? | Yes | ARCH-LM p < 0.001 |
+| Mean model (BIC) | ARMA(2, 2) | residual Ljung–Box p < 0.001 |
 
 Automatic choices can be wrong for unusual data; every decision above is shown with its evidence. Re-run with `--kind`, `--value-col` or `--regimes` to override them.

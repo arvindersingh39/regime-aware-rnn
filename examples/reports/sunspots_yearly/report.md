@@ -26,7 +26,7 @@ The series was taken to be a **level** (a price, index or stock of something) be
 | Maximum | 103.70 | 190.20 |
 | Skewness | 0.88 | 0.986 |
 | Excess kurtosis | 1.346 | 0.411 |
-| Jarque–Bera p-value | < 0.0001 | < 0.0001 |
+| Jarque–Bera p-value | < 0.001 | < 0.001 |
 
 Tails are **fatter than normal** (excess kurtosis 1.35; Jarque–Bera rejects normality), so large moves happen more often than a normal model allows. The distribution is right-skewed (skewness 0.88).
 
@@ -46,8 +46,8 @@ Rolling volatility ranges from 2.454 (around 1821) to 60.99 (around 1960), a rat
 
 | Test | H0 | Statistic | p-value | Decision (5%) | Conclusion |
 | --- | --- | --- | --- | --- | --- |
-| Ljung–Box Q(10) on values | No autocorrelation up to lag 10 | 516.89 | < 0.0001 | Reject H0 | autocorrelated |
-| Ljung–Box Q(10) on squared values | No autocorrelation up to lag 10 | 92.49 | < 0.0001 | Reject H0 | autocorrelated |
+| Ljung–Box Q(10) on values | No autocorrelation up to lag 10 | 516.89 | < 0.001 | Reject H0 | autocorrelated |
+| Ljung–Box Q(10) on squared values | No autocorrelation up to lag 10 | 92.49 | < 0.001 | Reject H0 | autocorrelated |
 
 The change is autocorrelated, so past values help predict the mean. The **squares are strongly autocorrelated**: big moves follow big moves (volatility clustering).
 
@@ -62,15 +62,15 @@ The change is autocorrelated, so past values help predict the mean. The **square
 | Series | Test | H0 | Statistic | p-value | Decision (5%) |
 | --- | --- | --- | --- | --- | --- |
 | Sunspots (level) | Augmented Dickey–Fuller (8 lags) | Unit root (non-stationary) | -2.838 | 0.053 | Do not reject H0 |
-| Sunspots (level) | Phillips–Perron Z(t) (lag 16) | Unit root (non-stationary) | -4.756 | < 0.0001 | Reject H0 |
+| Sunspots (level) | Phillips–Perron Z(t) (lag 16) | Unit root (non-stationary) | -4.756 | < 0.001 | Reject H0 |
 | Sunspots (level) | KPSS, level (lag 7) | Stationary | 0.67 | 0.015 | Reject H0 |
 
 **Sunspots (level):** mixed evidence: the unit-root tests disagree.
 
 | Series | Test | H0 | Statistic | p-value | Decision (5%) |
 | --- | --- | --- | --- | --- | --- |
-| Change | Augmented Dickey–Fuller (7 lags) | Unit root (non-stationary) | -14.86 | < 0.0001 | Reject H0 |
-| Change | Phillips–Perron Z(t) (lag 16) | Unit root (non-stationary) | -8.011 | < 0.0001 | Reject H0 |
+| Change | Augmented Dickey–Fuller (7 lags) | Unit root (non-stationary) | -14.86 | < 0.001 | Reject H0 |
+| Change | Phillips–Perron Z(t) (lag 16) | Unit root (non-stationary) | -8.011 | < 0.001 | Reject H0 |
 | Change | KPSS, level (lag 0) | Stationary | 0.0212 | > 0.10 | Do not reject H0 |
 
 **Change:** stationary: ADF and PP reject a unit root and KPSS does not reject stationarity.
@@ -81,7 +81,7 @@ ADF and PP test the null of a unit root, so a small p-value means stationary. KP
 
 | Test | H0 | Statistic | p-value | Decision (5%) | Conclusion |
 | --- | --- | --- | --- | --- | --- |
-| ARCH-LM (12 lags) | Constant conditional variance | 62.33 | < 0.0001 | Reject H0 | variance clusters (ARCH effects) |
+| ARCH-LM (12 lags) | Constant conditional variance | 62.33 | < 0.001 | Reject H0 | variance clusters (ARCH effects) |
 
 The conditional variance changes over time and can be predicted from recent squared moves, so a constant-variance model is not adequate.
 
@@ -139,18 +139,18 @@ The highest-variance regime has an sd 2.1 times that of the lowest. Regimes are 
 
 *Figure 6. Ljung–Box p-values by lag. Points above the dashed line: no evidence of leftover autocorrelation up to that lag.*
 
-After GARCH, the squared standardised residuals give Q(10) p < 0.0001: some volatility clustering is left; a richer variance model may help.
+After GARCH, the squared standardised residuals give Q(10) p < 0.001: some volatility clustering is left; a richer variance model may help.
 
 ## 11. Summary
 
 | Question | Answer | Evidence |
 | --- | --- | --- |
 | Fat tails? | Yes | excess kurtosis 1.35 |
-| Mean predictable from the past? | Yes | Ljung–Box Q(10) p < 0.0001 |
+| Mean predictable from the past? | Yes | Ljung–Box Q(10) p < 0.001 |
 | Stationary? | Stationary | on the change |
-| Volatility clusters? | Yes | ARCH-LM p < 0.0001 |
+| Volatility clusters? | Yes | ARCH-LM p < 0.001 |
 | Mean model (BIC) | ARMA(2, 2) | residual Ljung–Box p 0.003 |
 | Distinct variance regimes? | 2 fitted | sd ratio 2.1 |
-| GARCH absorbs clustering? | No | Q(10) on z² p < 0.0001 |
+| GARCH absorbs clustering? | No | Q(10) on z² p < 0.001 |
 
 Automatic choices can be wrong for unusual data; every decision above is shown with its evidence. Re-run with `--kind`, `--value-col` or `--regimes` to override them.

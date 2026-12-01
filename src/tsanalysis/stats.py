@@ -64,8 +64,8 @@ def fmt_p(p: float, bound: str = "") -> str:
         return f"{bound} {p:.2f}"
     if not np.isfinite(p):
         return "n/a"
-    if p < 1e-4:
-        return "< 0.0001"
+    if p < 1e-3:
+        return "< 0.001"
     return f"{p:.3f}" if p < 0.995 else "> 0.99"
 
 
@@ -78,7 +78,7 @@ def unit_root_tests(v: pd.Series) -> list[TestResult]:
     with warnings.catch_warnings():
         warnings.simplefilter("ignore")
         adf = ADF(a, trend="c", method="aic")
-        out.append(TestResult(f"Augmented Dickey–Fuller ({adf.lags} lags)", "Unit root (non-stationary)",
+        out.append(TestResult(f"Augmented Dickey–Fuller ({adf.lags} lag{'s' if adf.lags != 1 else ''})", "Unit root (non-stationary)",
                               float(adf.stat), float(adf.pvalue), adf.pvalue < ALPHA,
                               "stationary" if adf.pvalue < ALPHA else "unit root not rejected"))
         pp = PhillipsPerron(a, trend="c")
