@@ -1,0 +1,38 @@
+[build-system]
+requires = ["setuptools>=68"]
+build-backend = "setuptools.build_meta"
+
+[project]
+name = "regime-aware-rnn"
+version = "0.1.0"
+description = "Regime-aware RNN for volatility forecasting, and a general time-series analysis tool"
+readme = "README.md"
+license = { text = "MIT" }
+authors = [{ name = "Arvinder Singh" }]
+requires-python = ">=3.10"
+dependencies = [
+    "numpy>=1.26",
+    "pandas>=2.1",
+    "scipy>=1.11",
+    "matplotlib>=3.8",
+    "statsmodels>=0.14",
+    "arch>=6.2",
+    "openpyxl>=3.1",
+]
+
+[project.optional-dependencies]
+rnn = ["torch>=2.1"]
+dev = ["pytest>=8"]
+
+[project.scripts]
+tsanalysis = "tsanalysis.cli:main"
+
+[project.urls]
+Repository = "https://github.com/arvindersingh39/regime-aware-rnn"
+
+[tool.setuptools.packages.find]
+where = ["src"]
+
+[tool.pytest.ini_options]
+testpaths = ["tests"]
+filterwarnings = ["ignore::FutureWarning", "ignore::DeprecationWarning"]

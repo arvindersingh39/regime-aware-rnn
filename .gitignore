@@ -1,0 +1,32 @@
+# Python
+__pycache__/
+*.py[cod]
+*.egg-info/
+build/
+dist/
+
+# Environments
+.venv/
+venv/
+.env
+
+# Jupyter
+.ipynb_checkpoints/
+
+# Licensed data (CRSP) and outputs that contain daily returns, see data/README.md
+data/*
+!data/README.md
+results/sp500/predictions.csv
+results/sp500/garch/garch_forecasts.csv
+results/sp500/improve/vol_rnn_forecasts.csv
+results/sp500/improve/regime_labels_daily.csv
+results/sp500/improve/sp500_window_2025.csv
+results/sp500/models/
+
+# Tooling
+.pytest_cache/
+.ruff_cache/
+.DS_Store
+.idea/
+.vscode/
+*_report/
